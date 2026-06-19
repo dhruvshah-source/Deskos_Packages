@@ -1,0 +1,12 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Vodafone Hourly Bar Fetch Save",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "reliance_hourly_bar_fetcher.py",
+    "bulkOutput": true,
+    "input": {},
+    "output": {}
+  }
+}

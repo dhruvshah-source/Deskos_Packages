@@ -1,0 +1,9 @@
+{
+  "trigger": 1,
+  "asset": {
+    "symbol": "VOD.LSE",
+    "code": "VOD",
+    "name": "Vodafone Group",
+    "matched_asset": "VOD.LSE"
+  }
+}

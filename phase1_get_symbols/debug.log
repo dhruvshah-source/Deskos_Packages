@@ -1,0 +1,28 @@
+[2026-05-27 14:02:03] Phase 1 - Get BSE30 Symbols - Started
+[2026-05-27 14:02:03] Input loaded from: C:\Users\Lenovo\Desktop\Dhruv\phase1_get_symbols\sample.json
+[2026-05-27 14:02:03] Target Schema: FinancialMarketData
+[2026-05-27 14:02:03] Fetching BSE30 Symbols from SecuritiesMaster
+[2026-05-27 14:02:03] Executing Query on schema [FinancialMarketData]
+[2026-05-27 14:02:03] Opening SSH Tunnel → 213.165.92.140:22
+[2026-05-27 14:02:06] SSH Tunnel Established
+[2026-05-27 14:02:07] MySQL Connection Established
+[2026-05-27 14:02:07] Using Schema: FinancialMarketData
+[2026-05-27 14:02:07] Rows Fetched: 30
+[2026-05-27 14:02:07] MySQL Connection Closed
+[2026-05-27 14:02:07] SSH Tunnel Closed
+[2026-05-27 14:02:07] Symbols Fetched: 30
+[2026-05-27 14:02:07] Phase 1 Completed Successfully
+[2026-05-27 17:30:56] Phase 1 - Get BSE30 Symbols - Started
+[2026-05-27 17:30:56] Input loaded from: C:\Users\Lenovo\Desktop\Dhruv\phase1_get_symbols\sample.json
+[2026-05-27 17:30:56] Target Schema: FinancialMarketData
+[2026-05-27 17:30:56] Fetching BSE30 Symbols from SecuritiesMaster
+[2026-05-27 17:30:56] Executing Query on schema [FinancialMarketData]
+[2026-05-27 17:30:56] Opening SSH Tunnel → 213.165.92.140:22
+[2026-05-27 17:30:58] SSH Tunnel Established
+[2026-05-27 17:30:59] MySQL Connection Established
+[2026-05-27 17:30:59] Using Schema: FinancialMarketData
+[2026-05-27 17:31:00] Rows Fetched: 30
+[2026-05-27 17:31:00] MySQL Connection Closed
+[2026-05-27 17:31:00] SSH Tunnel Closed
+[2026-05-27 17:31:00] Symbols Fetched: 30
+[2026-05-27 17:31:00] Phase 1 Completed Successfully

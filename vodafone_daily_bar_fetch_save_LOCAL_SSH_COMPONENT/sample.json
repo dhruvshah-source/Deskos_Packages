@@ -1,0 +1,10 @@
+{
+  "trigger": 1,
+  "asset": {
+    "symbol": "VOD.LSE",
+    "code": "VOD",
+    "name": "Vodafone Group",
+    "symbol_id": "bfd5bd91-354b-11ef-81a7-509a4c740852",
+    "symbol_index": "FTSE100"
+  }
+}

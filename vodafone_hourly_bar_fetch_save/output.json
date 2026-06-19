@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "mode": "realtime_to_bse30_hourly",
+  "symbol": "RELIANCE.NSE",
+  "asset_code": "RELIANCE",
+  "asset_name": "Reliance Industries Limited",
+  "symbol_id": "d4fd9200-e96e-1bc8-e5b4-54fbf6000000",
+  "symbol_index": "BSE SENSEX",
+  "table": "FinancialMarketData.BSE30HourlyBarData",
+  "rows_fetched": 1,
+  "rows_prepared": 1,
+  "mysql_affected_rows": 1,
+  "hourly_bar": {
+    "timestamp": "1781604000",
+    "symbol_id": "d4fd9200-e96e-1bc8-e5b4-54fbf6000000",
+    "isin_code": "RELIANCE",
+    "datetime": "2026-06-16 10:00:00",
+    "open": 1313.4,
+    "high": 1333.4,
+    "low": 1306.4,
+    "close": 1328.6,
+    "volume": 18509383,
+    "gmtoffset": 0,
+    "source": "EODHD",
+    "symbol_index": "BSE SENSEX",
+    "ETZ_bar_time": "2026-06-16 16:00:00",
+    "RecordDateTime": "2026-06-16 12:10:12"
+  },
+  "run_time_utc": "2026-06-16 12:10:17"
+}

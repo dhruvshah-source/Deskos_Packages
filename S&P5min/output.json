@@ -1,0 +1,36 @@
+[
+    {
+        "code": "AIZ.US",
+        "timestamp": 1773864120,
+        "gmtoffset": 0,
+        "open": 216.29,
+        "close": 212.1,
+        "high": 216.29,
+        "low": 211.64,
+        "volume": 553866.0,
+        "previousClose": 217.32,
+        "change": -5.22,
+        "change_p": -2.402,
+        "symbol_name": "AIZ.NYSE",
+        "symbol_id": "9a681400-5db6-9157-add1-a24f18000000",
+        "dateTime": "2026-03-18 20:02:00",
+        "ETZ_bar_time": "2026-03-18 16:02:00"
+    },
+    {
+        "code": "MNST.US",
+        "timestamp": 1773864120,
+        "gmtoffset": 0,
+        "open": 77.365,
+        "close": 74.09,
+        "high": 77.435,
+        "low": 73.775,
+        "volume": 6745550.0,
+        "previousClose": 77.59,
+        "change": -3.5,
+        "change_p": -4.5109,
+        "symbol_name": "MNST.NASDAQ",
+        "symbol_id": "86115700-c786-fd82-dc7b-6ccd4b000000",
+        "dateTime": "2026-03-18 20:02:00",
+        "ETZ_bar_time": "2026-03-18 16:02:00"
+    }
+]

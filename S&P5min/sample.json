@@ -1,0 +1,16 @@
+{
+  "symbols": [
+    {
+      "symbol_name": "^GSPC.NYSE",
+      "symbol_id": "SP500"
+    },
+    {
+      "symbol_name": "AIZ.NYSE",
+      "symbol_id": "9a681400-5db6-9157-add1-a24f18000000"
+    },
+    {
+      "symbol_name": "MNST.NASDAQ",
+      "symbol_id": "86115700-c786-fd82-dc7b-6ccd4b000000"
+    }
+  ]
+}

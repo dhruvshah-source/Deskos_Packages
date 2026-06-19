@@ -1,0 +1,65 @@
+[2026-06-16T05:40:34+00:00] vodafone_5min_bar_fetch_save: Fetching EODHD 5-minute bars for VOD.LSE
+[2026-06-16T05:40:36+00:00] vodafone_5min_bar_fetch_save: EODHD returned 103 rows
+[2026-06-16T05:40:36+00:00] vodafone_5min_bar_fetch_save: Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16T05:41:42+00:00] vodafone_5min_bar_fetch_save: SSH tunnel closed
+[2026-06-16T08:41:25+00:00] vodafone_5min_bar_fetch_save: Fetching today's EODHD 5-minute bars for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 23:59:59 BST
+[2026-06-16T08:41:27+00:00] vodafone_5min_bar_fetch_save: EODHD request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&from=1781564400&to=1781650799&fmt=json
+[2026-06-16T08:41:27+00:00] vodafone_5min_bar_fetch_save: EODHD status=200; response_preview=[]
+[2026-06-16T08:41:27+00:00] vodafone_5min_bar_fetch_save: EODHD returned 0 rows for today's date
+[2026-06-16T08:43:29+00:00] vodafone_5min_bar_fetch_save: Fetching today's EODHD 5-minute bars for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 09:43:29 BST from_ts=1781564400 to_ts=1781599409
+[2026-06-16T08:43:30+00:00] vodafone_5min_bar_fetch_save: EODHD request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&from=1781564400&to=1781599409&fmt=json
+[2026-06-16T08:43:30+00:00] vodafone_5min_bar_fetch_save: EODHD status=200; response_preview=[]
+[2026-06-16T08:43:30+00:00] vodafone_5min_bar_fetch_save: EODHD returned 0 rows for today's date
+[2026-06-16T08:44:55+00:00] vodafone_5min_bar_fetch_save: Fetching today's EODHD 5-minute bars for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 09:44:55 BST from_ts=1781564400 to_ts=1781599495
+[2026-06-16T08:44:56+00:00] vodafone_5min_bar_fetch_save: EODHD today request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&from=1781564400&to=1781599495&fmt=json
+[2026-06-16T08:44:56+00:00] vodafone_5min_bar_fetch_save: EODHD today status=200; response_preview=[]
+[2026-06-16T08:44:56+00:00] vodafone_5min_bar_fetch_save: Today filtered request returned 0 rows. Trying fallback request without from/to.
+[2026-06-16T08:44:59+00:00] vodafone_5min_bar_fetch_save: EODHD fallback request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&fmt=json
+[2026-06-16T08:44:59+00:00] vodafone_5min_bar_fetch_save: EODHD fallback status=200; response_preview=[{"timestamp":1771315200,"gmtoffset":0,"datetime":"2026-02-17 08:00:00","open":114.300003,"high":114.800003,"low":114.25,"close":114.400001,"volume":null},{"timestamp":1771315500,"gmtoffset":0,"datetime":"2026-02-17 08:05:00","open":114.25,"high":114.650001,"low":114.25,"close":114.550003,"volume":212517},{"timestamp":1771315800,"gmtoffset":0,"datetime":"2026-02-17 08:10:00","open":114.550003,"high":114.550003,"low":114.349998,"close":114.400001,"volume":136073},{"timestamp":1771316100,"gmtoffset":0,"datetime":"2026-02-17 08:15:00","open":114.349998,"high":114.550003,"low":114.349998,"close":114.349998,"volume":36439},{"timestamp":1771316400,"gmtoffset":0,"datetime":"2026-02-17 08:20:00","open":114.349998,"high":114.449996,"low":114.150001,"close":114.400001,"volume":92901},{"timestamp":1771316700,"gmtoffset":0,"datetime":"2026-02-17 08:25:00","open":114.356002,"high":114.400001,"low":114.25,"close":114.300003,"volume":155555},{"timestamp":1771317000,"gmtoffset":0,"datetime":"2026-02-1
+[2026-06-16T08:44:59+00:00] vodafone_5min_bar_fetch_save: EODHD fallback returned 8343 rows before today's filter
+[2026-06-16T08:46:55+00:00] vodafone_5min_bar_fetch_save: Fetching today's EODHD 5-minute bars for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 09:46:55 BST from_ts=1781564400 to_ts=1781599615
+[2026-06-16T08:46:57+00:00] vodafone_5min_bar_fetch_save: EODHD today request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&from=1781564400&to=1781599615&fmt=json
+[2026-06-16T08:46:57+00:00] vodafone_5min_bar_fetch_save: EODHD today status=200; response_preview=[]
+[2026-06-16T08:46:57+00:00] vodafone_5min_bar_fetch_save: Today filtered request returned 0 rows. Trying fallback request without from/to.
+[2026-06-16T08:46:59+00:00] vodafone_5min_bar_fetch_save: EODHD fallback request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&fmt=json
+[2026-06-16T08:46:59+00:00] vodafone_5min_bar_fetch_save: EODHD fallback status=200; response_preview=[{"timestamp":1771315200,"gmtoffset":0,"datetime":"2026-02-17 08:00:00","open":114.300003,"high":114.800003,"low":114.25,"close":114.400001,"volume":null},{"timestamp":1771315500,"gmtoffset":0,"datetime":"2026-02-17 08:05:00","open":114.25,"high":114.650001,"low":114.25,"close":114.550003,"volume":212517},{"timestamp":1771315800,"gmtoffset":0,"datetime":"2026-02-17 08:10:00","open":114.550003,"high":114.550003,"low":114.349998,"close":114.400001,"volume":136073},{"timestamp":1771316100,"gmtoffset":0,"datetime":"2026-02-17 08:15:00","open":114.349998,"high":114.550003,"low":114.349998,"close":114.349998,"volume":36439},{"timestamp":1771316400,"gmtoffset":0,"datetime":"2026-02-17 08:20:00","open":114.349998,"high":114.449996,"low":114.150001,"close":114.400001,"volume":92901},{"timestamp":1771316700,"gmtoffset":0,"datetime":"2026-02-17 08:25:00","open":114.356002,"high":114.400001,"low":114.25,"close":114.300003,"volume":155555},{"timestamp":1771317000,"gmtoffset":0,"datetime":"2026-02-1
+[2026-06-16T08:46:59+00:00] vodafone_5min_bar_fetch_save: EODHD fallback returned 8343 rows before today's filter
+[2026-06-16T08:53:52+00:00] vodafone_5min_bar_fetch_save: Fetching today's EODHD 5-minute bars for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 09:53:52 BST from_ts=1781564400 to_ts=1781600032
+[2026-06-16T08:53:54+00:00] vodafone_5min_bar_fetch_save: EODHD today request URL: https://eodhd.com/api/intraday/VOD.LSE?api_token=62e7e62d51eae6.66089092&interval=5m&from=1781564400&to=1781600032&fmt=json
+[2026-06-16T08:53:54+00:00] vodafone_5min_bar_fetch_save: EODHD today status=200; response_preview=[]
+[2026-06-16T08:53:54+00:00] vodafone_5min_bar_fetch_save: Intraday returned 0 rows. Trying EODHD real-time endpoint.
+[2026-06-16T08:53:56+00:00] vodafone_5min_bar_fetch_save: EODHD realtime request URL: https://eodhd.com/api/real-time/VOD.LSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16T08:53:56+00:00] vodafone_5min_bar_fetch_save: EODHD realtime status=200; response_preview={"code":"VOD.LSE","timestamp":1781599020,"gmtoffset":0,"open":111.9,"high":113.6,"low":111.6,"close":113.3,"volume":2897591,"previousClose":112.5,"change":0.8,"change_p":0.7111}
+[2026-06-16T08:53:56+00:00] vodafone_5min_bar_fetch_save: EODHD real-time returned 1 latest row
+[2026-06-16T08:53:56+00:00] vodafone_5min_bar_fetch_save: Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16T08:54:00+00:00] vodafone_5min_bar_fetch_save: SSH tunnel closed
+[2026-06-16 10:14:16] Fetching Vodafone real-time data from EODHD: VOD.LSE
+[2026-06-16 10:14:18] EODHD realtime URL: https://eodhd.com/api/real-time/VOD.LSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:14:18] EODHD realtime status=200; response_preview={"code":"VOD.LSE","timestamp":1781603880,"gmtoffset":0,"open":111.9,"high":113.6,"low":111.6,"close":113.5,"volume":14678020,"previousClose":112.5,"change":1,"change_p":0.8889}
+[2026-06-16 10:14:18] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 10:14:22] 5MinBarData upsert affected rows: 1
+[2026-06-16 10:14:22] SSH tunnel closed
+[2026-06-16 10:14:22] FATAL ERROR: Object of type Decimal is not JSON serializable
+[2026-06-16 10:17:40] Fetching Vodafone real-time data from EODHD: VOD.LSE
+[2026-06-16 10:17:41] EODHD realtime URL: https://eodhd.com/api/real-time/VOD.LSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:17:41] EODHD realtime status=200; response_preview={"code":"VOD.LSE","timestamp":1781604120,"gmtoffset":0,"open":111.9,"high":113.6,"low":111.6,"close":113.4,"volume":14719400,"previousClose":112.5,"change":0.9,"change_p":0.8}
+[2026-06-16 10:17:41] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 10:17:46] 5MinBarData upsert affected rows: 1
+[2026-06-16 10:17:46] SSH tunnel closed
+[2026-06-16 10:48:53] Fetching Vodafone real-time data from EODHD: RELIANCE.NSE
+[2026-06-16 10:48:54] EODHD realtime URL: https://eodhd.com/api/real-time/RELIANCE.NSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:48:54] EODHD realtime status=200; response_preview={"code":"RELIANCE.NSE","timestamp":1781604000,"gmtoffset":0,"open":1313.4,"high":1333.4,"low":1306.4,"close":1328.6,"volume":18509383,"previousClose":1307,"change":21.6,"change_p":1.6526}
+[2026-06-16 10:48:54] DATABASE ERROR: (1049, "Unknown database 'financialmarketdata'")
+[2026-06-16 10:48:54] FATAL ERROR: (1049, "Unknown database 'financialmarketdata'")
+[2026-06-16 10:49:12] Fetching Vodafone real-time data from EODHD: RELIANCE.NSE
+[2026-06-16 10:49:13] EODHD realtime URL: https://eodhd.com/api/real-time/RELIANCE.NSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:49:13] EODHD realtime status=200; response_preview={"code":"RELIANCE.NSE","timestamp":1781604000,"gmtoffset":0,"open":1313.4,"high":1333.4,"low":1306.4,"close":1328.6,"volume":18509383,"previousClose":1307,"change":21.6,"change_p":1.6526}
+[2026-06-16 10:49:13] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 10:49:18] 5MinBarData upsert affected rows: 1
+[2026-06-16 10:49:18] SSH tunnel closed
+[2026-06-16 11:51:25] Fetching Vodafone real-time data from EODHD: RELIANCE.NSE
+[2026-06-16 11:51:27] EODHD realtime URL: https://eodhd.com/api/real-time/RELIANCE.NSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 11:51:27] EODHD realtime status=200; response_preview={"code":"RELIANCE.NSE","timestamp":1781604000,"gmtoffset":0,"open":1313.4,"high":1333.4,"low":1306.4,"close":1328.6,"volume":18509383,"previousClose":1307,"change":21.6,"change_p":1.6526}
+[2026-06-16 11:51:27] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 11:51:31] 5MinBarData upsert affected rows: 1
+[2026-06-16 11:51:31] SSH tunnel closed

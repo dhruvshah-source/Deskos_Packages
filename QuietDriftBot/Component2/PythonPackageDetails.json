@@ -1,0 +1,46 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Component 2: Builds hourly OHLCV bars grouped by isin_code and filters eligible symbols using minimum bars and staleness checks",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "GetHourlyBars.py",
+    "bulkOutput": true,
+    "input": {
+      "HourlyBars": {
+        "run": {
+          "type": "String"
+        },
+        "isin_code": {
+          "type": "String"
+        },
+        "datetime": {
+          "type": "String"
+        },
+        "open": {
+          "type": "String"
+        },
+        "high": {
+          "type": "String"
+        },
+        "low": {
+          "type": "String"
+        },
+        "close": {
+          "type": "String"
+        },
+        "volume": {
+          "type": "String"
+        }
+      }
+    },
+    "output": {
+      "eligible_symbols": {
+        "type": "Array"
+      },
+      "bars_by_symbol": {
+        "type": "Object"
+      }
+    }
+  }
+}

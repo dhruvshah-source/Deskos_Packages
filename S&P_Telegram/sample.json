@@ -1,0 +1,43 @@
+{
+  "raw_data": [
+    {
+      "datetime": "2026-03-20 08:59:00",
+      "intelID": 1000008,
+      "name": "Bajaj Finance Limited",
+      "side": -1,
+      "entryPx": 824.90
+    },
+    {
+      "datetime": "2026-03-19 10:04:30",
+      "intelID": 1000008,
+      "name": "Infosys Limited",
+      "side": -1,
+      "entryPx": 1221.70
+    },
+    {
+      "datetime": "2026-02-20 05:15:02",
+      "intelID": 1000017,
+      "name": "Infosys Limited",
+      "side": 1,
+      "entryPx": 1352.20
+    }
+  ],
+
+  "summary": {
+    "datetime": "2026-02-20 05:15:02",
+    "bpsReturn": 69.04,
+    "side": "BUY",
+    "stock": "Infosys Limited",
+    "system": "RI1035_BSE30_AMPosVolFinder_Long_20_BPS_IntraDay_Bot",
+    "entryPrice": 1352.20,
+    "exitPrice": 1361.60
+  },
+
+  "analytics_data": {
+    "averageBpsReturn": 69.04,
+    "totalStockInsights": 1,
+    "totalBuys": 1,
+    "totalSells": 0
+
+  }
+}

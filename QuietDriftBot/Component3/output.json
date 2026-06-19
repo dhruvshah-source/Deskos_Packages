@@ -1,0 +1,69 @@
+[
+  {
+    "clean_symbols": [
+      "MNDI.LSE",
+      "ADM.LSE"
+    ],
+    "dirty_symbols": [],
+    "dirty_reasons": {},
+    "bars_by_symbol": {
+      "MNDI.LSE": [
+        {
+          "ts": "2024-06-27T07:00:00+00:00",
+          "open": 1510.5,
+          "high": 1550.0,
+          "low": 1469.0,
+          "close": 1548.0,
+          "volume": 120450
+        },
+        {
+          "ts": "2024-06-27T08:00:00+00:00",
+          "open": 1520.0,
+          "high": 1545.0,
+          "low": 1505.0,
+          "close": 1538.5,
+          "volume": 98430
+        }
+      ],
+      "ADM.LSE": [
+        {
+          "ts": "2024-06-27T07:00:00+00:00",
+          "open": 206.0,
+          "high": 207.6,
+          "low": 205.9,
+          "close": 206.4,
+          "volume": 68200
+        },
+        {
+          "ts": "2024-06-27T08:00:00+00:00",
+          "open": 207.2,
+          "high": 208.5,
+          "low": 206.8,
+          "close": 207.9,
+          "volume": 73450
+        }
+      ]
+    },
+    "run_context": {
+      "aliases": {
+        "MNDI.LSE": [
+          "MNDI.LSE",
+          "Mondi PLC",
+          "Mondi"
+        ],
+        "ADM.LSE": [
+          "ADM.LSE",
+          "Admiral Group PLC",
+          "Admiral Group"
+        ]
+      },
+      "params": {
+        "news_ttl_hours": 36
+      }
+    },
+    "debug": {
+      "news_ttl_hours": 36,
+      "articles_used": 0
+    }
+  }
+]

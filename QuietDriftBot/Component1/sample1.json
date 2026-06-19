@@ -1,0 +1,18 @@
+{
+	"Symbols": [
+		{
+			"assetMaxID": 740852,
+			"code": "III",
+			"name": "3i Group PLC",
+			"sector": "Industrials",
+			"exchange": "LSE"
+		},
+		{
+			"assetMaxID": 740853,
+			"code": "ADM",
+			"name": "Admiral Group PLC",
+			"sector": "Industrials",
+			"exchange": "LSE"
+		}
+	]
+}

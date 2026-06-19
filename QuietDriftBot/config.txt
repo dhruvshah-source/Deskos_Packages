@@ -1,0 +1,329 @@
+{
+	"name": "Quiet Drift Bot",
+	"description": "This bot continuously monitors FTSE100 stocks during the critical early trading window, combining hourly price with live news filtering to identify stocks likely to “catch up” with a rising market. It removes names influenced by company-specific news",
+	"flows": [
+		{
+			"type": "mySQLFlow",
+			"id": "idfe8c80c986f149c181cecbcec8307fe2",
+			"name": "Get Symbol",
+			"description": "Executes SQL statement",
+			"inputFrom": "",
+			"outputTo": "ide77b14b037e14f53acd739994f79961a",
+			"scheduler": {
+				"type": "cronBased",
+				"zoneId": "Europe/London",
+				"startDate": 1768827960.0,
+				"endDate": 1768827960.0,
+				"cronExpression": "0 */5 9-10 * * 1-5"
+			},
+			"action": {
+				"type": "executeAction",
+				"mapper": {},
+				"connectionProperties": {
+					"host": "127.0.0.1",
+					"port": 3306,
+					"userName": "root",
+					"password": "E00jHZY9jfGQz7hp0C/vOPLLQQlbSfdA/0fMy5cA7VmC76fW2w5AoNLyW9zRgI9ZId0+EJzKFdVlVKLrRynGfgl01LYq+TimTnOX7Qy4U5IULdrEMfy+lrF2yNnFuM2wVaVd3Ex05/WjZvb6RT4RkNqAELIKS0s8PQTwSJa9ylk+McDS1liYKkfaSdeKWd5j+CMQ5vea4u5spLWCFaZm6/hN6PHlJP0mIfk6JutiB/psGNy2Icr4Shxvr2WCYP4o4RYcF4gHXDqAI72tQh9K3AMUuRAeWAWQnCfc6Jgxp73bjCOcbFKbvJhpI/eBuyYlStNSGvg/rCfvhTELJ9LgNMuRDEgUndvphLDruA==C+Y9AwAP1C9ewXGKLRpEAx/pjYy/QiwQZu1gu4yoRZt0Ry/8Sm6WMhOhMFeyARrp2ocV1KGTJIR5W2lLOyR+ic7CxjI/",
+					"schemaName": "FinancialMarketData"
+				},
+				"sqlStatement": "SELECT\nsm.assetMaxID,\nsm.name,\nsm.code,\nsm.sector,\nsm.exchange\nFROM SecuritiesMaster sm \nJOIN assetConfiguration ac\nON ac.assetMaxID = sm.assetMaxID\nWHERE ac.InExchangeCode = 1\nAND exchange = 'LSE';"
+			}
+		},
+		{
+			"type": "pythonScriptFlow",
+			"id": "ide77b14b037e14f53acd739994f79961a",
+			"name": "Run Context",
+			"description": "Executes Python script",
+			"inputFrom": "ide77b14b037e14f53acd739994f79961a",
+			"outputTo": "id28500850077b45c881cb0563348d3a23",
+			"scheduler": null,
+			"action": {
+				"type": "pythonExecuteAction",
+				"mapper": {
+					"Symbols": {
+						"assetMaxID": "idfe8c80c986f149c181cecbcec8307fe2.assetMaxID",
+						"code": "idfe8c80c986f149c181cecbcec8307fe2.code",
+						"name": "idfe8c80c986f149c181cecbcec8307fe2.name",
+						"sector": "idfe8c80c986f149c181cecbcec8307fe2.sector",
+						"exchange": "idfe8c80c986f149c181cecbcec8307fe2.exchange"
+					}
+				},
+				"algoName": "Build_run_context",
+				"mainScript": "Build_run_context.py",
+				"bulkOutput": true
+			}
+		},
+		{
+			"type": "mySQLFlow",
+			"id": "id28500850077b45c881cb0563348d3a23",
+			"name": "Get the Hourly Data",
+			"description": "Executes SQL statement",
+			"inputFrom": "id28500850077b45c881cb0563348d3a23",
+			"outputTo": "id9455fe6d132a432eaefede89fce0b3bd",
+			"scheduler": null,
+			"action": {
+				"type": "executeAction",
+				"mapper": {},
+				"connectionProperties": {
+					"host": "127.0.0.1",
+					"port": 3306,
+					"userName": "root",
+					"password": "E00jHZY9jfGQz7hp0C/vOPLLQQlbSfdA/0fMy5cA7VmC76fW2w5AoNLyW9zRgI9ZId0+EJzKFdVlVKLrRynGfgl01LYq+TimTnOX7Qy4U5IULdrEMfy+lrF2yNnFuM2wVaVd3Ex05/WjZvb6RT4RkNqAELIKS0s8PQTwSJa9ylk+McDS1liYKkfaSdeKWd5j+CMQ5vea4u5spLWCFaZm6/hN6PHlJP0mIfk6JutiB/psGNy2Icr4Shxvr2WCYP4o4RYcF4gHXDqAI72tQh9K3AMUuRAeWAWQnCfc6Jgxp73bjCOcbFKbvJhpI/eBuyYlStNSGvg/rCfvhTELJ9LgNMuRDEgUndvphLDruA==C+Y9AwAP1C9ewXGKLRpEAx/pjYy/QiwQZu1gu4yoRZt0Ry/8Sm6WMhOhMFeyARrp2ocV1KGTJIR5W2lLOyR+ic7CxjI/",
+					"schemaName": "FinancialMarketData"
+				},
+				"sqlStatement": "SELECT\n    h.isin_code,\n    h.dateTime AS datetime,\n    h.open,\n    h.high,\n    h.low,\n    h.close,\n    h.volume\nFROM FinancialMarketData.assetConfiguration a\nJOIN FinancialMarketData.SecuritiesMaster s\n    ON s.assetMaxID = a.assetMaxID\nJOIN FinancialMarketData.HourlyBarData h\n    ON h.isin_code = CONCAT(s.code, '.LSE')\nWHERE a.inExchangeCode = 1\n  \n  AND h.dateTime >= (UTC_TIMESTAMP() - INTERVAL 72 HOUR)\nORDER BY h.isin_code, h.dateTime;"
+			}
+		},
+		{
+			"type": "pythonScriptFlow",
+			"id": "id9455fe6d132a432eaefede89fce0b3bd",
+			"name": "Bars by symbol",
+			"description": "Executes Python script",
+			"inputFrom": "id9455fe6d132a432eaefede89fce0b3bd",
+			"outputTo": "id06be79d12be34dc396553f7219c0a3a7",
+			"scheduler": null,
+			"action": {
+				"type": "pythonExecuteAction",
+				"mapper": {
+					"HourlyBars": {
+						"run": "ide77b14b037e14f53acd739994f79961a.run",
+						"isin_code": "id28500850077b45c881cb0563348d3a23.isin_code",
+						"datetime": "id28500850077b45c881cb0563348d3a23.datetime",
+						"open": "id28500850077b45c881cb0563348d3a23.open",
+						"high": "id28500850077b45c881cb0563348d3a23.high",
+						"low": "id28500850077b45c881cb0563348d3a23.low",
+						"close": "id28500850077b45c881cb0563348d3a23.close",
+						"volume": "id28500850077b45c881cb0563348d3a23.volume"
+					}
+				},
+				"algoName": "GetHourlyBars",
+				"mainScript": "GetHourlyBars.py",
+				"bulkOutput": true
+			}
+		},
+		{
+			"type": "mySQLFlow",
+			"id": "id06be79d12be34dc396553f7219c0a3a7",
+			"name": "Get News",
+			"description": "Executes SQL statement",
+			"inputFrom": "id06be79d12be34dc396553f7219c0a3a7",
+			"outputTo": "idfbdc744013814663a64479fb87f65ec7",
+			"scheduler": null,
+			"action": {
+				"type": "executeAction",
+				"mapper": {},
+				"connectionProperties": {
+					"host": "127.0.0.1",
+					"port": 3306,
+					"userName": "root",
+					"password": "E00jHZY9jfGQz7hp0C/vOPLLQQlbSfdA/0fMy5cA7VmC76fW2w5AoNLyW9zRgI9ZId0+EJzKFdVlVKLrRynGfgl01LYq+TimTnOX7Qy4U5IULdrEMfy+lrF2yNnFuM2wVaVd3Ex05/WjZvb6RT4RkNqAELIKS0s8PQTwSJa9ylk+McDS1liYKkfaSdeKWd5j+CMQ5vea4u5spLWCFaZm6/hN6PHlJP0mIfk6JutiB/psGNy2Icr4Shxvr2WCYP4o4RYcF4gHXDqAI72tQh9K3AMUuRAeWAWQnCfc6Jgxp73bjCOcbFKbvJhpI/eBuyYlStNSGvg/rCfvhTELJ9LgNMuRDEgUndvphLDruA==C+Y9AwAP1C9ewXGKLRpEAx/pjYy/QiwQZu1gu4yoRZt0Ry/8Sm6WMhOhMFeyARrp2ocV1KGTJIR5W2lLOyR+ic7CxjI/",
+					"schemaName": "FinancialMarketData"
+				},
+				"sqlStatement": "SELECT \npublished_datetime,\ntitle,\ndescription,\nlink\nFROM NewsArticles\nWHERE published_datetime >= DATE_SUB(UTC_TIMESTAMP(), INTERVAL 96 HOUR);"
+			}
+		},
+		{
+			"type": "pythonScriptFlow",
+			"id": "idfbdc744013814663a64479fb87f65ec7",
+			"name": "Classification of the News",
+			"description": "Executes Python script",
+			"inputFrom": "idfbdc744013814663a64479fb87f65ec7",
+			"outputTo": "id59b3ff499de741f8b1b8ea3311665025",
+			"scheduler": null,
+			"action": {
+				"type": "pythonExecuteAction",
+				"mapper": {
+					"summary": "id06be79d12be34dc396553f7219c0a3a7.description",
+					"eligible_symbols": "id9455fe6d132a432eaefede89fce0b3bd.eligible_symbols",
+					"published_time": "id06be79d12be34dc396553f7219c0a3a7.published_datetime",
+					"title": "id06be79d12be34dc396553f7219c0a3a7.title",
+					"run_context": "ide77b14b037e14f53acd739994f79961a.run_context",
+					"bars_by_symbol": "id9455fe6d132a432eaefede89fce0b3bd.bars_by_symbol",
+					"url": "id06be79d12be34dc396553f7219c0a3a7.link"
+				},
+				"algoName": "Get_clean_symbol_news",
+				"mainScript": "Get_clean_symbol_news.py",
+				"bulkOutput": true
+			}
+		},
+		{
+			"type": "pythonScriptFlow",
+			"id": "id59b3ff499de741f8b1b8ea3311665025",
+			"name": "Signals Generator",
+			"description": "Executes Python script",
+			"inputFrom": "id59b3ff499de741f8b1b8ea3311665025",
+			"outputTo": "idf5b89847439a4604a9e4d99899fcfd35",
+			"scheduler": null,
+			"action": {
+				"type": "pythonExecuteAction",
+				"mapper": {
+					"dirty_symbols": "idfbdc744013814663a64479fb87f65ec7.dirty_symbols",
+					"run_context": "idfbdc744013814663a64479fb87f65ec7.run_context",
+					"clean_symbols": "idfbdc744013814663a64479fb87f65ec7.clean_symbols",
+					"dirty_reasons": "idfbdc744013814663a64479fb87f65ec7.dirty_reasons",
+					"bars_by_symbol": "idfbdc744013814663a64479fb87f65ec7.bars_by_symbol"
+				},
+				"algoName": "QuietDriftBarReadinessEvaluator",
+				"mainScript": "QuietDriftBarReadinessEvaluator.py",
+				"bulkOutput": true
+			}
+		},
+		{
+			"type": "mySQLFlow",
+			"id": "idf5b89847439a4604a9e4d99899fcfd35",
+			"name": "Save",
+			"description": "Saves record(s) in MySQL",
+			"inputFrom": "idf5b89847439a4604a9e4d99899fcfd35",
+			"outputTo": "",
+			"scheduler": null,
+			"action": {
+				"type": "saveAction",
+				"mapper": {
+					"symbol": "id59b3ff499de741f8b1b8ea3311665025.symbol",
+					"gapBPS": "id59b3ff499de741f8b1b8ea3311665025.gapBPS",
+					"assetMaxID": "id59b3ff499de741f8b1b8ea3311665025.assetMaxID",
+					"confidence": "id59b3ff499de741f8b1b8ea3311665025.confidence",
+					"peerDriftScore": "id59b3ff499de741f8b1b8ea3311665025.peerDriftScore",
+					"hourlyRangePct": "id59b3ff499de741f8b1b8ea3311665025.hourlyRangePct",
+					"rationaleJson": "id59b3ff499de741f8b1b8ea3311665025.rationaleJson",
+					"relToPeersBPS": "id59b3ff499de741f8b1b8ea3311665025.relToPeersBPS",
+					"createdAt": "new java.text.SimpleDateFormat('YYYY-MM-dd HH:mm:ss').format(new java.util.Date())",
+					"datetime": "id59b3ff499de741f8b1b8ea3311665025.datetime",
+					"newsClean": "id59b3ff499de741f8b1b8ea3311665025.newsClean",
+					"intelLifeStart": "id59b3ff499de741f8b1b8ea3311665025.intelLifeStart",
+					"metricsJson": "id59b3ff499de741f8b1b8ea3311665025.metricsJson",
+					"intelLifeEnd": "id59b3ff499de741f8b1b8ea3311665025.intelLifeEnd",
+					"belowYdayClose": "id59b3ff499de741f8b1b8ea3311665025.belowYdayClose",
+					"runID": "id59b3ff499de741f8b1b8ea3311665025.runID",
+					"botID": "id59b3ff499de741f8b1b8ea3311665025.botID",
+					"hourlyCloseToHigh": "id59b3ff499de741f8b1b8ea3311665025.hourlyCloseToHigh",
+					"value": "id59b3ff499de741f8b1b8ea3311665025.value",
+					"laggardScore": "id59b3ff499de741f8b1b8ea3311665025.laggardScore"
+				},
+				"connectionProperties": {
+					"host": "127.0.0.1",
+					"port": 3306,
+					"userName": "root",
+					"password": "E00jHZY9jfGQz7hp0C/vOPLLQQlbSfdA/0fMy5cA7VmC76fW2w5AoNLyW9zRgI9ZId0+EJzKFdVlVKLrRynGfgl01LYq+TimTnOX7Qy4U5IULdrEMfy+lrF2yNnFuM2wVaVd3Ex05/WjZvb6RT4RkNqAELIKS0s8PQTwSJa9ylk+McDS1liYKkfaSdeKWd5j+CMQ5vea4u5spLWCFaZm6/hN6PHlJP0mIfk6JutiB/psGNy2Icr4Shxvr2WCYP4o4RYcF4gHXDqAI72tQh9K3AMUuRAeWAWQnCfc6Jgxp73bjCOcbFKbvJhpI/eBuyYlStNSGvg/rCfvhTELJ9LgNMuRDEgUndvphLDruA==C+Y9AwAP1C9ewXGKLRpEAx/pjYy/QiwQZu1gu4yoRZt0Ry/8Sm6WMhOhMFeyARrp2ocV1KGTJIR5W2lLOyR+ic7CxjI/",
+					"schemaName": "FinancialMarketData"
+				},
+				"tableName": "tblQuietDriftIntel",
+				"columns": [
+					{
+						"name": "quietDriftID",
+						"typeName": "BIGINT",
+						"typeLength": 19
+					},
+					{
+						"name": "runID",
+						"typeName": "BIGINT",
+						"typeLength": 19
+					},
+					{
+						"name": "botID",
+						"typeName": "INT",
+						"typeLength": 10
+					},
+					{
+						"name": "datetime",
+						"typeName": "DATETIME",
+						"typeLength": null
+					},
+					{
+						"name": "assetMaxID",
+						"typeName": "VARCHAR",
+						"typeLength": 50
+					},
+					{
+						"name": "symbol",
+						"typeName": "VARCHAR",
+						"typeLength": 20
+					},
+					{
+						"name": "value",
+						"typeName": "TINYINT",
+						"typeLength": 3
+					},
+					{
+						"name": "confidence",
+						"typeName": "DECIMAL",
+						"typeLength": 5
+					},
+					{
+						"name": "peerDriftScore",
+						"typeName": "DECIMAL",
+						"typeLength": 5
+					},
+					{
+						"name": "laggardScore",
+						"typeName": "DECIMAL",
+						"typeLength": 5
+					},
+					{
+						"name": "relToPeersBPS",
+						"typeName": "DECIMAL",
+						"typeLength": 8
+					},
+					{
+						"name": "gapBPS",
+						"typeName": "DECIMAL",
+						"typeLength": 8
+					},
+					{
+						"name": "belowYdayClose",
+						"typeName": "TINYINT",
+						"typeLength": 3
+					},
+					{
+						"name": "newsClean",
+						"typeName": "TINYINT",
+						"typeLength": 3
+					},
+					{
+						"name": "hourlyCloseToHigh",
+						"typeName": "DECIMAL",
+						"typeLength": 4
+					},
+					{
+						"name": "hourlyRangePct",
+						"typeName": "DECIMAL",
+						"typeLength": 6
+					},
+					{
+						"name": "rationaleJson",
+						"typeName": "BLOB",
+						"typeLength": 65535
+					},
+					{
+						"name": "metricsJson",
+						"typeName": "BLOB",
+						"typeLength": 65535
+					},
+					{
+						"name": "intelLifeStart",
+						"typeName": "DATETIME",
+						"typeLength": null
+					},
+					{
+						"name": "intelLifeEnd",
+						"typeName": "DATETIME",
+						"typeLength": null
+					},
+					{
+						"name": "createdAt",
+						"typeName": "DATETIME",
+						"typeLength": null
+					}
+				],
+				"constraints": [
+					{
+						"type": "PRIMARY_KEY",
+						"columnNames": [
+							"quietDriftID"
+						]
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,12 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Vodafone News Fetch Save",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "vodafone_news_fetch_save.py",
+    "bulkOutput": true,
+    "input": {},
+    "output": {}
+  }
+}

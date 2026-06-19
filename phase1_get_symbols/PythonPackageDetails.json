@@ -1,0 +1,16 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "DB1010 P1 GetBSE30Symbols",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "phase1_get_symbols.py",
+    "bulkOutput": true,
+    "input": {},
+    "output": {
+      "symbols": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "run": true,
+    "now_london": "2026-01-22T07:11:15.447294+00:00",
+    "eligible_assets": [
+      "ADM",
+      "III"
+    ],
+    "run_context": {
+      "now": "2026-01-22T07:11:15.447294+00:00",
+      "timezone": "Europe/London",
+      "universe": [
+        {
+          "symbol": "ADM",
+          "sector": "Industrials",
+          "aliases": "Admiral Group PLC",
+          "assetMaxID": 740853
+        },
+        {
+          "symbol": "III",
+          "sector": "Industrials",
+          "aliases": "3i Group PLC",
+          "assetMaxID": 740852
+        }
+      ],
+      "params": {
+        "peer_drift_threshold": 20,
+        "laggard_threshold": 20,
+        "cooldown_minutes": 45,
+        "news_ttl_hours": 36
+      },
+      "peer_mode": "sector"
+    }
+  }
+]

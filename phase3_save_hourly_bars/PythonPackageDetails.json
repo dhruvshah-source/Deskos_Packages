@@ -1,0 +1,56 @@
+{
+    "version": "DeskOs-1.5",
+    "description": "DB1010 P3 SaveHourlyBars",
+    "dependencies": [],
+    "pythonVersion": "3.12.3",
+    "mainScript": {
+        "name": "phase3_save_hourly_bars.py",
+        "bulkOutput": false,
+        "input": {
+            "timestamp": {
+                "type": "String"
+            },
+            "symbol_id": {
+                "type": "String"
+            },
+            "isin_code": {
+                "type": "String"
+            },
+            "datetime": {
+                "type": "String"
+            },
+            "open": {
+                "type": "String"
+            },
+            "high": {
+                "type": "String"
+            },
+            "low": {
+                "type": "String"
+            },
+            "close": {
+                "type": "String"
+            },
+            "volume": {
+                "type": "String"
+            },
+            "gmtoffset": {
+                "type": "String"
+            },
+            "ETZ_bar_time": {
+                "type": "String"
+            }
+        },
+        "output": {
+            "status": {
+                "type": "String"
+            },
+            "rows_saved": {
+                "type": "String"
+            },
+            "rows_attempted": {
+                "type": "String"
+            }
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "asset_code": "VOD",
+  "asset_name": "Vodafone Group",
+  "matched_asset": "VOD.LSE",
+  "table": "FinancialMarketData.NewsArticles",
+  "fetched_count": 1,
+  "prepared_count": 1,
+  "upserted_count": 1,
+  "articles": [
+    {
+      "article_id": "3f96f1b724b0d3a867ba2222afecb7f9",
+      "title": "Two Weeks Left to Enter The Global Supply Chain Awards",
+      "source": "EODHD",
+      "description": "BizClik Media Limited London, 15 June 2026 – Supply Chain Digital, a BizClik brand, has announced that entries for the global supply chain awards will close in just two weeks, with the deadline set for 29 June 2026. The awards celebrate excellence across enterprise organisations, innovative companies, and individuals who are shaping the future of global supply chain management. Co-located with the global sustainability awards, and global procurement awards, the ceremony will take place on 8 September 2026, bringing together industry leaders to recognise outstanding achievement across eight categories. Now in its second year, The Global Supply Chain Awards offer supply chain professionals and organisations the opportunity to showcase their innovation, resilience, and strategic impact. From large-scale enterprises to emerging",
+      "link": "https://finance.yahoo.com/sectors/technology/articles/two-weeks-left-enter-global-113000941.html",
+      "published_datetime": "2026-06-15 11:30:00",
+      "matched_asset": "VOD.LSE"
+    }
+  ],
+  "run_time_utc": "2026-06-16 05:57:34"
+}

@@ -1,0 +1,56 @@
+[2026-05-27 13:40:13] Phase 3 - Save Hourly Bars - Started
+[2026-05-27 13:40:13] Input loaded from: C:\Users\Lenovo\Desktop\Dhruv\phase3_save_hourly_bars\sample.json
+[2026-05-27 13:40:13] Hourly Bars Received: 3
+[2026-05-27 13:40:13] Rows prepared for insert: 3
+[2026-05-27 13:40:13] Inserting 3 rows into BSE30HourlyBarData
+[2026-05-27 13:40:13] Opening SSH Tunnel → 213.165.92.140:22
+[2026-05-27 13:40:16] SSH Tunnel Established
+[2026-05-27 13:40:17] MySQL Connection Established
+[2026-05-27 13:40:17] Using Schema: FinancialMarketData
+[2026-05-27 13:40:17] Inserted Rows: 3
+[2026-05-27 13:40:17] MySQL Connection Closed
+[2026-05-27 13:40:17] SSH Tunnel Closed
+[2026-05-27 13:40:17] Save complete. Rows inserted: 3
+[2026-05-27 13:40:17] Phase 3 Completed Successfully
+[2026-05-27 14:03:47] Phase 3 - Save Hourly Bars - Started
+[2026-05-27 14:03:47] Input loaded from: C:\Users\Lenovo\Desktop\Dhruv\phase3_save_hourly_bars\sample.json
+[2026-05-27 14:03:47] Hourly Bars Received: 30
+[2026-05-27 14:03:47] Rows prepared for insert: 30
+[2026-05-27 14:03:47] Inserting 30 rows into BSE30HourlyBarData
+[2026-05-27 14:03:47] Opening SSH Tunnel → 213.165.92.140:22
+[2026-05-27 14:03:49] SSH Tunnel Established
+[2026-05-27 14:03:50] MySQL Connection Established
+[2026-05-27 14:03:50] Using Schema: FinancialMarketData
+[2026-05-27 14:03:50] Inserted Rows: 30
+[2026-05-27 14:03:50] MySQL Connection Closed
+[2026-05-27 14:03:50] SSH Tunnel Closed
+[2026-05-27 14:03:50] Save complete. Rows inserted: 30
+[2026-05-27 14:03:50] Phase 3 Completed Successfully
+[2026-05-27 17:30:47] Phase 3 - Save Hourly Bars - Started
+[2026-05-27 17:30:47] Input loaded from: C:\Users\Lenovo\Desktop\Dhruv\phase3_save_hourly_bars\sample.json
+[2026-05-27 17:30:47] Hourly Bars Received: 30
+[2026-05-27 17:30:47] Rows prepared for insert: 30
+[2026-05-27 17:30:47] Inserting 30 rows into BSE30HourlyBarData
+[2026-05-27 17:30:47] Opening SSH Tunnel → 213.165.92.140:22
+[2026-05-27 17:30:50] SSH Tunnel Established
+[2026-05-27 17:30:51] MySQL Connection Established
+[2026-05-27 17:30:51] Using Schema: FinancialMarketData
+[2026-05-27 17:30:51] Inserted Rows: 30
+[2026-05-27 17:30:52] MySQL Connection Closed
+[2026-05-27 17:30:52] SSH Tunnel Closed
+[2026-05-27 17:30:52] Save complete. Rows inserted: 30
+[2026-05-27 17:30:52] Phase 3 Completed Successfully
+[2026-05-27 17:32:39] Phase 3 - Save Hourly Bars - Started
+[2026-05-27 17:32:39] Input loaded from: C:\Users\Lenovo\Desktop\Dhruv\phase3_save_hourly_bars\sample.json
+[2026-05-27 17:32:39] Hourly Bars Received: 30
+[2026-05-27 17:32:39] Rows prepared for insert: 30
+[2026-05-27 17:32:39] Inserting 30 rows into BSE30HourlyBarData
+[2026-05-27 17:32:39] Opening SSH Tunnel → 213.165.92.140:22
+[2026-05-27 17:32:42] SSH Tunnel Established
+[2026-05-27 17:32:43] MySQL Connection Established
+[2026-05-27 17:32:43] Using Schema: FinancialMarketData
+[2026-05-27 17:32:43] Inserted Rows: 30
+[2026-05-27 17:32:43] MySQL Connection Closed
+[2026-05-27 17:32:43] SSH Tunnel Closed
+[2026-05-27 17:32:43] Save complete. Rows inserted: 30
+[2026-05-27 17:32:43] Phase 3 Completed Successfully

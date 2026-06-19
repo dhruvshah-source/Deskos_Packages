@@ -1,0 +1,12 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Fetch Vodafone Group 5-minute bar data from EODHD and save into FinancialMarketData.5MinBarData",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "reliance_5min_bar_fetcher.py",
+    "bulkOutput": true,
+    "input": {},
+    "output": {}
+  }
+}

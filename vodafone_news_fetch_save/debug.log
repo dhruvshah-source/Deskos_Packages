@@ -1,0 +1,5 @@
+[2026-06-16 05:57:27] Fetching EODHD news for VOD.LSE from 2026-06-09 to 2026-06-16
+[2026-06-16 05:57:30] EODHD returned 50 articles; 1 after date filter
+[2026-06-16 05:57:30] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 05:57:34] Rows upserted into NewsArticles: 1
+[2026-06-16 05:57:34] SSH tunnel closed

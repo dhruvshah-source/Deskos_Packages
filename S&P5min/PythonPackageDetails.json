@@ -1,0 +1,67 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Fetching Live Delayed EOD Historical data",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "S&P500_5MinDataFetcher.py",
+    "bulkOutput": true,
+    "input": {
+      "symbols": {
+        "symbol_name": {
+          "type": "String"
+        },
+        "symbol_id": {
+          "type": "String"
+        }
+      }
+    },
+    "output": {
+      "code": {
+        "type": "String"
+      },
+      "timestamp": {
+        "type": "String"
+      },
+      "gmtoffset": {
+        "type": "String"
+      },
+      "open": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      },
+      "low": {
+        "type": "String"
+      },
+      "close": {
+        "type": "String"
+      },
+      "volume": {
+        "type": "String"
+      },
+      "previousClose": {
+        "type": "String"
+      },
+      "change" : {
+        "type": "String"
+      },
+      "change_p": {
+        "type": "String"
+      },
+      "symbol_name": {
+        "type": "String"
+      },
+      "symbol_id": {
+        "type": "String"
+      },
+      "dateTime": {
+        "type": "String"
+      },
+      "ETZ_bar_time": {
+        "type": "String"
+      }
+    }
+  }
+}

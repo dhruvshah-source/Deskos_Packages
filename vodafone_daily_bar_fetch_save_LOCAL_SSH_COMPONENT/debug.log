@@ -1,0 +1,5 @@
+[2026-06-16 06:02:39] Fetching daily bars from EODHD for VOD.LSE: 2026-05-17 to 2026-06-16
+[2026-06-16 06:02:42] EODHD returned 20 daily bars
+[2026-06-16 06:02:42] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 06:02:46] Rows upserted into DailyBarData: 20
+[2026-06-16 06:02:46] SSH tunnel closed

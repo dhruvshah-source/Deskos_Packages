@@ -1,0 +1,124 @@
+{
+    "symbols": [
+        {
+            "Symbol": "BEL.NSE",
+            "id": "1fcbc300-3b07-a0f0-b861-468977000000"
+        },
+        {
+            "Symbol": "TRENT.NSE",
+            "id": "8eee5e00-4dcb-f81f-f45f-fdec82000000"
+        },
+        {
+            "Symbol": "ADANIPORTS.NSE",
+            "id": "280f0600-3709-9e85-5acd-3dc1aa000000"
+        },
+        {
+            "Symbol": "BAJFINANCE.NSE",
+            "id": "9b915300-91f6-3d62-ff4b-1d0c07000000"
+        },
+        {
+            "Symbol": "ETERNAL.NSE",
+            "id": "c6a7b400-df77-f893-b29b-e470b8000000"
+        },
+        {
+            "Symbol": "KOTAKBANK.NSE",
+            "id": "70da3d00-b244-9c02-c4d2-c83e11000000"
+        },
+        {
+            "Symbol": "BHARTIARTL.NSE",
+            "id": "0379c500-c285-92de-e95f-bf3819000000"
+        },
+        {
+            "Symbol": "TATASTEEL.NSE",
+            "id": "c12fae00-2047-44eb-c13b-7d96d2000000"
+        },
+        {
+            "Symbol": "BAJAJFINSV.NSE",
+            "id": "dd319b00-8835-a944-4fc3-ef42cf000000"
+        },
+        {
+            "Symbol": "SUNPHARMA.NSE",
+            "id": "a5d79000-6458-c2a2-0a5f-7b5554000000"
+        },
+        {
+            "Symbol": "ULTRACEMCO.NSE",
+            "id": "8ff77800-6798-f401-44e1-dfedbc000000"
+        },
+        {
+            "Symbol": "TATAMOTORS.NSE",
+            "id": "96194d00-d2c6-89ba-0dec-b63221000000"
+        },
+        {
+            "Symbol": "SBIN.NSE",
+            "id": "9e4d5600-718e-1736-77fb-5078fa000000"
+        },
+        {
+            "Symbol": "NTPC.NSE",
+            "id": "eea2c700-df92-c01f-7464-05d1bb000000"
+        },
+        {
+            "Symbol": "ITC.NSE",
+            "id": "d2418f00-09d6-41f4-6d05-218f03000000"
+        },
+        {
+            "Symbol": "AXISBANK.NSE",
+            "id": "7a176000-6ad8-2560-7f64-448624000000"
+        },
+        {
+            "Symbol": "TITAN.NSE",
+            "id": "28b8d500-e308-8095-3278-ad2c29000000"
+        },
+        {
+            "Symbol": "RELIANCE.NSE",
+            "id": "d4fd9200-e96e-1bc8-e5b4-54fbf6000000"
+        },
+        {
+            "Symbol": "POWERGRID.NSE",
+            "id": "cc1fba00-9ea7-ac3c-a3fa-4b4a9e000000"
+        },
+        {
+            "Symbol": "MARUTI.NSE",
+            "id": "71e35700-cc10-97e4-1555-aa3f4b000000"
+        },
+        {
+            "Symbol": "TECHM.NSE",
+            "id": "64374800-6e18-56c0-b9e6-a91e8c000000"
+        },
+        {
+            "Symbol": "ICICIBANK.NSE",
+            "id": "33a8e100-6168-e7e6-1537-7adff5000000"
+        },
+        {
+            "Symbol": "ASIANPAINT.NSE",
+            "id": "2449e900-3da5-c8cf-919b-28537d000000"
+        },
+        {
+            "Symbol": "HDFCBANK.NSE",
+            "id": "073ee200-bbea-6894-b291-d4a646000000"
+        },
+        {
+            "Symbol": "TCS.NSE",
+            "id": "55821f00-f654-19b9-0df6-c5fc93000000"
+        },
+        {
+            "Symbol": "HINDUNILVR.NSE",
+            "id": "3664e400-4100-c1ba-8de7-ae4ce8000000"
+        },
+        {
+            "Symbol": "LT.NSE",
+            "id": "7e864c00-103b-dd27-2041-c95ed0000000"
+        },
+        {
+            "Symbol": "M&M.NSE",
+            "id": "14eaf100-19e1-a9b8-0dff-d5c705000000"
+        },
+        {
+            "Symbol": "HCLTECH.NSE",
+            "id": "425e0a00-d92c-24ec-c128-5e01ee000000"
+        },
+        {
+            "Symbol": "INFY.NSE",
+            "id": "59f10b00-9bb7-d17f-aed3-4ad53f000000"
+        }
+    ]
+}

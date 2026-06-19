@@ -1,0 +1,50 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Component 3: Filters eligible symbols using recent news and alias-based matching",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "Get_clean_symbol_news.py",
+    "bulkOutput": true,
+    "input": {
+      "eligible_symbols": {
+        "type": "Array"
+      },
+      "bars_by_symbol": {
+        "type": "Object"
+      },
+      "run_context": {
+        "type": "Object"
+      },
+      "published_time": {
+        "type": "Array"
+      },
+      "title": {
+        "type": "Array"
+      },
+      "summary": {
+        "type": "Array"
+      },
+      "url": {
+        "type": "Array"
+      }
+    },
+    "output": {
+      "clean_symbols": {
+        "type": "Array"
+      },
+      "dirty_symbols": {
+        "type": "Array"
+      },
+      "dirty_reasons": {
+        "type": "Object"
+      },
+      "bars_by_symbol": {
+        "type": "Object"
+      },
+      "run_context": {
+        "type": "Object"
+      }
+    }
+  }
+}

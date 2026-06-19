@@ -1,0 +1,80 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Component 1: Builds run context and eligible universe using parallel input arrays with London time gate",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "Build_run_context.py",
+    "bulkOutput": true,
+    "input": {
+      "Symbols": {
+        "assetMaxID": {
+          "type": "String"
+        },
+        "code": {
+          "type": "String"
+        },
+        "name": {
+          "type": "String"
+        },
+        "sector": {
+          "type": "String"
+        },
+        "exchange": {
+          "type": "String"
+        }
+      }
+    },
+    "output": {
+      "run": {
+        "type": "String"
+      },
+      "now_london": {
+        "type": "String"
+      },
+      "eligible_assets": {
+        "type": "String",
+        "items": {
+          "type": "String"
+        }
+      },
+      "run_context": {
+        "type": "String",
+        "properties": {
+          "now": {
+            "type": "String"
+          },
+          "timezone": {
+            "type": "String"
+          },
+          "universe": {
+            "type": "String",
+            "items": {
+              "type": "String",
+              "properties": {
+                "symbol": {
+                  "type": "String"
+                },
+                "sector": {
+                  "type": "String"
+                },
+                "aliases": {
+                  "type": "String"
+                },
+                "assetMaxID": {
+                  "type": "String"
+                }
+              }
+            }
+          },
+          "params": {
+            "type": "String"
+          },
+          "peer_mode": {
+            "type": "String"
+          }
+        }
+      }
+    }
+  }
+}

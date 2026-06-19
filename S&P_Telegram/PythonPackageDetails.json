@@ -1,0 +1,80 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Send BSE Systematic End of Day Summary to Telegram using raw trade data.",
+  "pythonVersion": "3.12.3",
+  "dependencies": [],
+  "mainScript": {
+    "name": "S&P_EOD_Telegram.py",
+    "bulkOutput": true,
+    "input": {
+      "raw_data":
+        {
+          "datetime": {
+            "type": "String"
+          },
+          "intelID": {
+            "type": "String"
+          },
+          "name": {
+            "type": "String"
+          },
+          "side": {
+            "type": "String"
+          },
+          "entryPx": {
+            "type": "String"
+          }
+        },
+      "summary":
+        {
+          "datetime": {
+            "type": "String"
+          },
+          "bpsReturn": {
+            "type": "String"
+          },
+          "side": {
+            "type": "String"
+          },
+          "stock": {
+            "type": "String"
+          },
+          "system": {
+            "type": "String"
+          },
+          "entryPrice": {
+            "type": "String"
+          },
+          "exitPrice": {
+            "type": "String"
+          },
+          "rn": {
+            "type": "String"
+          }
+        },
+      "analytics_data":
+        {
+          "averageBpsReturn": {
+            "type": "String"
+          },
+          "totalStockInsights": {
+            "type": "String"
+          },
+          "totalBuys": {
+            "type": "String"
+          },
+          "totalSell": {
+            "type": "String"
+          }
+        }
+    },
+    "output": {
+      "status": {
+        "type": "String"
+      },
+      "error": {
+        "type": "String"
+      }
+    }
+  }
+}

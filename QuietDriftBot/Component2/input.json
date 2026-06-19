@@ -1,0 +1,484 @@
+{
+  "HourlyBars": [
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T08:00:00Z",
+      "open": 1500,
+      "high": 1505,
+      "low": 1495,
+      "close": 1502,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T09:00:00Z",
+      "open": 1501,
+      "high": 1506,
+      "low": 1496,
+      "close": 1503,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T10:00:00Z",
+      "open": 1502,
+      "high": 1507,
+      "low": 1497,
+      "close": 1504,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T11:00:00Z",
+      "open": 1503,
+      "high": 1508,
+      "low": 1498,
+      "close": 1505,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T12:00:00Z",
+      "open": 1504,
+      "high": 1509,
+      "low": 1499,
+      "close": 1506,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T13:00:00Z",
+      "open": 1505,
+      "high": 1510,
+      "low": 1500,
+      "close": 1507,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T14:00:00Z",
+      "open": 1506,
+      "high": 1511,
+      "low": 1501,
+      "close": 1508,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T15:00:00Z",
+      "open": 1507,
+      "high": 1512,
+      "low": 1502,
+      "close": 1509,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T16:00:00Z",
+      "open": 1508,
+      "high": 1513,
+      "low": 1503,
+      "close": 1510,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T17:00:00Z",
+      "open": 1509,
+      "high": 1514,
+      "low": 1504,
+      "close": 1511,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T18:00:00Z",
+      "open": 1510,
+      "high": 1515,
+      "low": 1505,
+      "close": 1512,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T19:00:00Z",
+      "open": 1511,
+      "high": 1516,
+      "low": 1506,
+      "close": 1513,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T20:00:00Z",
+      "open": 1512,
+      "high": 1517,
+      "low": 1507,
+      "close": 1514,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T21:00:00Z",
+      "open": 1513,
+      "high": 1518,
+      "low": 1508,
+      "close": 1515,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T22:00:00Z",
+      "open": 1514,
+      "high": 1519,
+      "low": 1509,
+      "close": 1516,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-09T23:00:00Z",
+      "open": 1515,
+      "high": 1520,
+      "low": 1510,
+      "close": 1517,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T00:00:00Z",
+      "open": 1516,
+      "high": 1521,
+      "low": 1511,
+      "close": 1518,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T01:00:00Z",
+      "open": 1517,
+      "high": 1522,
+      "low": 1512,
+      "close": 1519,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T02:00:00Z",
+      "open": 1518,
+      "high": 1523,
+      "low": 1513,
+      "close": 1520,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T03:00:00Z",
+      "open": 1519,
+      "high": 1524,
+      "low": 1514,
+      "close": 1521,
+      "volume": "100000"
+    },
+{
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T04:00:00Z",
+      "open": 1520,
+      "high": 1525,
+      "low": 1515,
+      "close": 1522,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T05:00:00Z",
+      "open": 1521,
+      "high": 1526,
+      "low": 1516,
+      "close": 1523,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T06:00:00Z",
+      "open": 1522,
+      "high": 1527,
+      "low": 1517,
+      "close": 1524,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "MNDI.LSE",
+      "datetime": "2026-01-10T07:00:00Z",
+      "open": 1523,
+      "high": 1528,
+      "low": 1518,
+      "close": 1525,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T08:00:00Z",
+      "open": 200,
+      "high": 205,
+      "low": 195,
+      "close": 202,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T09:00:00Z",
+      "open": 201,
+      "high": 206,
+      "low": 196,
+      "close": 203,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T10:00:00Z",
+      "open": 202,
+      "high": 207,
+      "low": 197,
+      "close": 204,
+      "volume": "10000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T11:00:00Z",
+      "open": 203,
+      "high": 208,
+      "low": 198,
+      "close": 205,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T12:00:00Z",
+      "open": 204,
+      "high": 209,
+      "low": 199,
+      "close": 206,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T13:00:00Z",
+      "open": 205,
+      "high": 210,
+      "low": 200,
+      "close": 207,
+      "volume": "10000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T14:00:00Z",
+      "open": 206,
+      "high": 211,
+      "low": 201,
+      "close": 208,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T15:00:00Z",
+      "open": 207,
+      "high": 212,
+      "low": 202,
+      "close": 209,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T16:00:00Z",
+      "open": 208,
+      "high": 213,
+      "low": 203,
+      "close": 210,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T17:00:00Z",
+      "open": 209,
+      "high": 214,
+      "low": 204,
+      "close": 211,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T18:00:00Z",
+      "open": 210,
+      "high": 215,
+      "low": 205,
+      "close": 212,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T19:00:00Z",
+      "open": 211,
+      "high": 216,
+      "low": 206,
+      "close": 213,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T20:00:00Z",
+      "open": 212,
+      "high": 217,
+      "low": 207,
+      "close": 214,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T21:00:00Z",
+      "open": 213,
+      "high": 218,
+      "low": 208,
+      "close": 215,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T22:00:00Z",
+      "open": 214,
+      "high": 219,
+      "low": 209,
+      "close": 216,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-09T23:00:00Z",
+      "open": 215,
+      "high": 220,
+      "low": 210,
+      "close": 217,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T00:00:00Z",
+      "open": 216,
+      "high": 221,
+      "low": 211,
+      "close": 218,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T01:00:00Z",
+      "open": 217,
+      "high": 222,
+      "low": 212,
+      "close": 219,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T02:00:00Z",
+      "open": 218,
+      "high": 223,
+      "low": 213,
+      "close": 220,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T03:00:00Z",
+      "open": 219,
+      "high": 224,
+      "low": 214,
+      "close": 221,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T04:00:00Z",
+      "open": 220,
+      "high": 225,
+      "low": 215,
+      "close": 222,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T05:00:00Z",
+      "open": 221,
+      "high": 226,
+      "low": 216,
+      "close": 223,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T06:00:00Z",
+      "open": 222,
+      "high": 227,
+      "low": 217,
+      "close": 224,
+      "volume": "100000"
+    },
+    {
+      "run": true,
+      "isin_code": "ADM.LSE",
+      "datetime": "2026-01-10T07:00:00Z",
+      "open": 223,
+      "high": 228,
+      "low": 218,
+      "close": 225,
+      "volume": "100000"
+    }
+  ]
+}

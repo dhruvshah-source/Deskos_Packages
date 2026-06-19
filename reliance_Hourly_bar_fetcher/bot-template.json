@@ -1,0 +1,57 @@
+{
+  "name": "DB1020_RelainceHourlyBarDataFetcher",
+  "description": "Fetches Vodafone Group hourly bar data from EODHD and saves/upserts records into FinancialMarketData.HourlyBarData.",
+  "flows": [
+    {
+      "type": "mySQLFlow",
+      "id": "flowzero",
+      "name": "Phase 0: ScheduleTrigger",
+      "description": "Lightweight MySQL trigger query to drive DeskOS scheduler before Python hourly bar fetch.",
+      "inputFrom": "",
+      "outputTo": "flowone",
+      "scheduler": {
+        "type": "cronBased",
+        "zoneId": "Europe/London",
+        "startDate": "01/01/2026 08:00 AM[Europe/London]",
+        "endDate": "01/01/2027 06:00 PM[Europe/London]",
+        "cronExpression": "0 10 4-11 * * 1-5"
+      },
+      "action": {
+        "type": "executeAction",
+        "connectionName": "InstaIntelDeskOSDB",
+        "sqlStatement": "SELECT 1 AS trigger_ok;",
+        "mapper": {}
+      },
+      "metadata": {
+        "position": {
+          "x": "300",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowone",
+      "name": "Phase 1: FetchSaveVodafoneHourlyBarData",
+      "description": "Fetch VOD.LSE hourly bars from EODHD and save/upsert into FinancialMarketData.HourlyBarData.",
+      "inputFrom": "flowone",
+      "outputTo": "",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "trigger": "flowzero.trigger_ok"
+        },
+        "algoName": "reliance_hourly_bar_fetcher",
+        "mainScript": "reliance_hourly_bar_fetcher.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "600",
+          "y": "100"
+        }
+      }
+    }
+  ]
+}

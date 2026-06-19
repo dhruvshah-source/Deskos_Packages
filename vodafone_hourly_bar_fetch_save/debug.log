@@ -1,0 +1,44 @@
+[2026-06-16 05:52:50] Fetching hourly bars from EODHD for VOD.LSE
+[2026-06-16 05:52:53] EODHD returned 810 hourly bars
+[2026-06-16 05:52:53] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 05:53:01] Rows upserted into HourlyBarData: 854
+[2026-06-16 05:53:01] SSH tunnel closed
+[2026-06-16 08:28:55] Fetching today's hourly bars from EODHD for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 23:59:59 BST
+[2026-06-16 08:28:58] EODHD returned 0 hourly bars for today's date
+[2026-06-16 08:33:39] Fetching today's hourly bars from EODHD for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 23:59:59 BST from_ts=1781564400 to_ts=1781650799
+[2026-06-16 08:33:41] EODHD status=200; response_preview=[]
+[2026-06-16 08:33:41] EODHD returned 0 hourly bars for today's date
+[2026-06-16 08:34:06] Fetching today's hourly bars from EODHD for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 23:59:59 BST from_ts=1781564400 to_ts=1781650799
+[2026-06-16 08:34:08] EODHD status=200; response_preview=[]
+[2026-06-16 08:34:08] EODHD returned 0 hourly bars for today's date
+[2026-06-16 09:00:23] Fetching today's hourly bars from EODHD for VOD.LSE; from=2026-06-16 00:00:00 BST to=2026-06-16 23:59:59 BST from_ts=1781564400 to_ts=1781650799
+[2026-06-16 09:00:26] EODHD status=200; response_preview=[]
+[2026-06-16 09:00:26] EODHD returned 0 hourly bars for today's date
+[2026-06-16 10:03:56] Fetching Vodafone real-time data from EODHD: VOD.LSE
+[2026-06-16 10:03:58] EODHD realtime URL: https://eodhd.com/api/real-time/VOD.LSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:03:58] EODHD realtime status=200; response_preview={"code":"VOD.LSE","timestamp":1781603280,"gmtoffset":0,"open":111.9,"high":113.6,"low":111.6,"close":113.25,"volume":3856466,"previousClose":112.5,"change":0.75,"change_p":0.6667}
+[2026-06-16 10:03:58] DATABASE ERROR: (1049, "Unknown database 'financialmarketdata'")
+[2026-06-16 10:03:58] FATAL ERROR: (1049, "Unknown database 'financialmarketdata'")
+[2026-06-16 10:07:38] Fetching Vodafone real-time data from EODHD: VOD.LSE
+[2026-06-16 10:07:41] EODHD realtime URL: https://eodhd.com/api/real-time/VOD.LSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:07:41] EODHD realtime status=200; response_preview={"code":"VOD.LSE","timestamp":1781603460,"gmtoffset":0,"open":111.9,"high":113.6,"low":111.6,"close":113.35,"volume":3884932,"previousClose":112.5,"change":0.85,"change_p":0.7556}
+[2026-06-16 10:07:41] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 10:07:41] DATABASE ERROR: name 'SSHTunnelForwarder' is not defined
+[2026-06-16 10:07:41] FATAL ERROR: cannot access local variable 'tunnel' where it is not associated with a value
+[2026-06-16 10:09:47] Fetching Vodafone real-time data from EODHD: VOD.LSE
+[2026-06-16 10:09:48] EODHD realtime URL: https://eodhd.com/api/real-time/VOD.LSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 10:09:48] EODHD realtime status=200; response_preview={"code":"VOD.LSE","timestamp":1781603640,"gmtoffset":0,"open":111.9,"high":113.6,"low":111.6,"close":113.45,"volume":3916312,"previousClose":112.5,"change":0.95,"change_p":0.8444}
+[2026-06-16 10:09:48] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 10:09:53] HourlyBarData upsert affected rows: 1
+[2026-06-16 10:09:53] SSH tunnel closed
+[2026-06-16 12:09:52] Fetching Reliance real-time data from EODHD: RELIANCE.NSE
+[2026-06-16 12:09:54] EODHD realtime URL: https://eodhd.com/api/real-time/RELIANCE.NSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 12:09:54] EODHD realtime status=200; response_preview={"code":"RELIANCE.NSE","timestamp":1781604000,"gmtoffset":0,"open":1313.4,"high":1333.4,"low":1306.4,"close":1328.6,"volume":18509383,"previousClose":1307,"change":21.6,"change_p":1.6526}
+[2026-06-16 12:09:54] DATABASE ERROR: (1049, "Unknown database 'financialmarketdata'")
+[2026-06-16 12:09:54] FATAL ERROR: (1049, "Unknown database 'financialmarketdata'")
+[2026-06-16 12:10:11] Fetching Reliance real-time data from EODHD: RELIANCE.NSE
+[2026-06-16 12:10:12] EODHD realtime URL: https://eodhd.com/api/real-time/RELIANCE.NSE?api_token=62e7e62d51eae6.66089092&fmt=json
+[2026-06-16 12:10:12] EODHD realtime status=200; response_preview={"code":"RELIANCE.NSE","timestamp":1781604000,"gmtoffset":0,"open":1313.4,"high":1333.4,"low":1306.4,"close":1328.6,"volume":18509383,"previousClose":1307,"change":21.6,"change_p":1.6526}
+[2026-06-16 12:10:12] Opening SSH tunnel to 213.165.92.140:22
+[2026-06-16 12:10:17] BSE30HourlyBarData upsert affected rows: 1
+[2026-06-16 12:10:17] SSH tunnel closed

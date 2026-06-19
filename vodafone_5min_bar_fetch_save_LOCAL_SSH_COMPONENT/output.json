@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "mode": "vodafone_only_realtime_to_5min",
+  "symbol": "RELIANCE.NSE",
+  "asset_code": "RELIANCE",
+  "asset_name": "Reliance Industries Limited",
+  "symbol_id": "d4fd9200-e96e-1bc8-e5b4-54fbf6000000",
+  "table": "FinancialMarketData.5MinBarData",
+  "rows_fetched": 1,
+  "rows_prepared": 1,
+  "mysql_affected_rows": 1,
+  "five_min_bar": {
+    "code": "RELIANCE",
+    "timestamp": 1781604000,
+    "gmtoffset": 0,
+    "open": 1313.4,
+    "high": 1333.4,
+    "low": 1306.4,
+    "close": 1328.6,
+    "volume": 18509383,
+    "previousClose": 1307.0,
+    "change": 21.6,
+    "change_p": 1.6526,
+    "symbol_name": "Reliance Industries Limited",
+    "symbol_id": "d4fd9200-e96e-1bc8-e5b4-54fbf6000000",
+    "dateTime": "2026-06-16 11:00:00",
+    "recordDateTime": "2026-06-16 11:51:27",
+    "ETZ_bar_time": "2026-06-16 11:00:00"
+  },
+  "run_time_utc": "2026-06-16 11:51:31"
+}

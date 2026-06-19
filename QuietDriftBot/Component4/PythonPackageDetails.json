@@ -1,0 +1,89 @@
+{
+	"version": "DeskOs-1.5",
+	"description": "Component: Calculates Quiet Drift intel rows for assets based on sector peer comparison",
+	"dependencies": [],
+	"pythonVersion": "3.12.3",
+	"mainScript": {
+		"name": "QuietDriftBarReadinessEvaluator.py",
+		"bulkOutput": true,
+		"input": {
+			"bars_by_symbol": {
+				"type": "String"
+			},
+			"run_context": {
+				"type": "String"
+			},
+			"clean_symbols": {
+				"type": "String"
+			},
+			"dirty_symbols": {
+				"type": "String"
+			},
+			"dirty_reasons": {
+				"type": "String"
+			}
+		},
+		"output": {
+			"quietDriftID": {
+				"type": "String"
+			},
+			"runID": {
+				"type": "String"
+			},
+			"botID": {
+				"type": "String"
+			},
+			"datetime": {
+				"type": "String"
+			},
+			"assetMaxID": {
+				"type": "String"
+			},
+			"symbol": {
+				"type": "String"
+			},
+			"value": {
+				"type": "String"
+			},
+			"confidence": {
+				"type": "String"
+			},
+			"peerDriftScore": {
+				"type": "String"
+			},
+			"laggardScore": {
+				"type": "String"
+			},
+			"relToPeersBPS": {
+				"type": "String"
+			},
+			"gapBPS": {
+				"type": "String"
+			},
+			"belowYdayClose": {
+				"type": "String"
+			},
+			"newsClean": {
+				"type": "String"
+			},
+			"hourlyCloseToHigh": {
+				"type": "String"
+			},
+			"hourlyRangePct": {
+				"type": "String"
+			},
+			"rationaleJson": {
+				"type": "String"
+			},
+			"metricsJson": {
+				"type": "String"
+			},
+			"intelLifeStart": {
+				"type": "String"
+			},
+			"intelLifeEnd": {
+				"type": "String"
+			}
+		}
+	}
+}

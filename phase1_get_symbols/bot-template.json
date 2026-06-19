@@ -1,0 +1,106 @@
+{
+  "name": "DB1010_BSE30HourlyBarFromRealtime",
+  "description": "Takes realtime data and stores hourly bar data for BSE30 symbols Updated to DeskOS mySQL-first scheduler pattern.",
+  "flows": [
+    {
+      "type": "mySQLFlow",
+      "id": "flowzero",
+      "name": "Phase 0: ScheduleTrigger",
+      "description": "Lightweight MySQL trigger query to drive DeskOS scheduler before Python flows.",
+      "inputFrom": "",
+      "outputTo": "flowone",
+      "scheduler": {
+        "type": "cronBased",
+        "zoneId": "Europe/London",
+        "startDate": "05/27/2026 04:00 AM[Europe/London]",
+        "endDate": "05/27/2027 04:00 AM[Europe/London]",
+        "cronExpression": "0 0 4-11 * * 1-5"
+      },
+      "action": {
+        "type": "executeAction",
+        "connectionName": "InstaIntelDeskOSDB",
+        "sqlStatement": "SELECT 1 AS trigger_ok;",
+        "mapper": {}
+      },
+      "metadata": {
+        "position": {
+          "x": "300",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowone",
+      "name": "Phase 1: Get BSE30 Symbols",
+      "description": "Fetches BSE30 symbols from SecuritiesMaster table",
+      "inputFrom": "flowone",
+      "outputTo": "flowtwo",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "trigger": "flowzero.trigger_ok"
+        },
+        "algoName": "phase1_get_symbols",
+        "mainScript": "phase1_get_symbols.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "600",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowtwo",
+      "name": "Phase 2: Compute Hourly Bars",
+      "description": "Reads minute-bar realtime data and computes BSE30 hourly bars",
+      "inputFrom": "flowtwo",
+      "outputTo": "flowthree",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "symbols": "flowone.symbols"
+        },
+        "algoName": "phase2_compute_hourly_bars",
+        "mainScript": "phase2_compute_hourly_bars.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "900",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowthree",
+      "name": "Phase 3: Save Hourly Bar Data",
+      "description": "Saves computed BSE30 hourly bar rows into BSE30HourlyBarData table",
+      "inputFrom": "flowthree",
+      "outputTo": "",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "hourly_bars": "flowtwo.hourly_bars",
+          "symbols": "flowone.symbols"
+        },
+        "algoName": "phase3_save_hourly_bars",
+        "mainScript": "phase3_save_hourly_bars.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "1200",
+          "y": "100"
+        }
+      }
+    }
+  ]
+}

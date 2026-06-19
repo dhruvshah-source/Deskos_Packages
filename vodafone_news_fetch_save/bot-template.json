@@ -1,0 +1,57 @@
+{
+  "name": "DB1018_VodafoneNewsArticleFetcher",
+  "description": "Fetches Vodafone Group news articles from EODHD and saves them into FinancialMarketData.NewsArticles.",
+  "flows": [
+    {
+      "type": "mySQLFlow",
+      "id": "flowzero",
+      "name": "Phase 0: ScheduleTrigger",
+      "description": "Lightweight MySQL trigger query to drive DeskOS scheduler before Python Vodafone news fetch.",
+      "inputFrom": "",
+      "outputTo": "flowone",
+      "scheduler": {
+        "type": "cronBased",
+        "zoneId": "Europe/London",
+        "startDate": "01/01/2026 08:00 AM[Europe/London]",
+        "endDate": "01/01/2027 06:00 PM[Europe/London]",
+        "cronExpression": "0 */15 8-18 * * 1-5"
+      },
+      "action": {
+        "type": "executeAction",
+        "connectionName": "InstaIntelDeskOSDB",
+        "sqlStatement": "SELECT 1 AS trigger_ok;",
+        "mapper": {}
+      },
+      "metadata": {
+        "position": {
+          "x": "300",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowone",
+      "name": "Phase 1: VodafoneNewsFetchSave",
+      "description": "Fetch Vodafone Group news articles from EODHD and save/upsert into FinancialMarketData.NewsArticles.",
+      "inputFrom": "flowone",
+      "outputTo": "",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "trigger": "flowzero.trigger_ok"
+        },
+        "algoName": "vodafone_news_fetch_save",
+        "mainScript": "vodafone_news_fetch_save.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "600",
+          "y": "100"
+        }
+      }
+    }
+  ]
+}
