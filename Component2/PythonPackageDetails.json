@@ -1,0 +1,47 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Trade Execution Engine: Consumes BUY/SELL signals and simulates trade execution with mock prices.",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "Trade_Execution_Engine.py",
+    "bulkOutput": true,
+    "input": {
+      "buy": {
+        "type": "String"
+      },
+      "sell": {
+        "type": "String"
+      }
+    },
+    "output": {
+      "buy_trade_id": {
+        "type": "String"
+      },
+      "sell_trade_id": {
+        "type": "String"
+      },
+      "buy_symbol": {
+        "type": "String"
+      },
+      "sell_symbol": {
+        "type": "String"
+      },
+      "buy_entry_price": {
+        "type": "String"
+      },
+      "sell_entry_price": {
+        "type": "String"
+      },
+      "quantity": {
+        "type": "String"
+      },
+      "execution_mode": {
+        "type": "String"
+      },
+      "entry_time": {
+        "type": "String"
+      }
+    }
+  }
+}

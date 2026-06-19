@@ -1,0 +1,42 @@
+[
+  {
+    "code": "AAPL",
+    "symbol_id": "AAPL",
+    "bars_count": "2",
+    "hour_open": "191.1",
+    "hour_close": "191.5",
+    "hour_high": "191.55",
+    "hour_low": "190.8",
+    "drift": "20.9314",
+    "max_hi_drift": "23.5479",
+    "max_low_drift": "15.6986",
+    "buy": {
+      "code": "AAPL",
+      "drift": 20.9314
+    },
+    "sell": {
+      "code": "MSFT",
+      "drift": -14.556
+    }
+  },
+  {
+    "code": "MSFT",
+    "symbol_id": "acc441c4-23c5-11ef-844c-509a4c740852",
+    "bars_count": "2",
+    "hour_open": "412.2",
+    "hour_close": "411.6",
+    "hour_high": "412.4",
+    "hour_low": "411.5",
+    "drift": "-14.556",
+    "max_hi_drift": "4.852",
+    "max_low_drift": "16.982",
+    "buy": {
+      "code": "AAPL",
+      "drift": 20.9314
+    },
+    "sell": {
+      "code": "MSFT",
+      "drift": -14.556
+    }
+  }
+]

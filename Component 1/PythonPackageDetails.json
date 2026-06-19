@@ -1,0 +1,76 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Component 1: Computes per-symbol hourly data from input rows and selects BUY/SELL based on drift. Outputs all symbols individually with buy/sell objects containing code and drift.",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "Hourly_Feature_Builder.py",
+    "bulkOutput": true,
+    "input": {
+      "rows": {
+        "code": {
+          "type": "String"
+        },
+        "symbol_id": {
+          "type": "String"
+        },
+        "recordDateTime": {
+          "type": "String"
+        },
+        "open": {
+          "type": "String"
+        },
+        "high": {
+          "type": "String"
+        },
+        "low": {
+          "type": "String"
+        },
+        "close": {
+          "type": "String"
+        },
+        "volume": {
+          "type": "String"
+        }
+      }
+    },
+    "output": {
+      "code": {
+        "type": "String"
+      },
+      "symbol_id": {
+        "type": "String"
+      },
+      "bars_count": {
+        "type": "String"
+      },
+      "hour_open": {
+        "type": "String"
+      },
+      "hour_close": {
+        "type": "String"
+      },
+      "hour_high": {
+        "type": "String"
+      },
+      "hour_low": {
+        "type": "String"
+      },
+      "drift": {
+        "type": "String"
+      },
+      "max_hi_drift": {
+        "type": "String"
+      },
+      "max_low_drift": {
+        "type": "String"
+      },
+      "buy": {
+        "type": "String"
+      },
+      "sell": {
+        "type": "String"
+      }
+    }
+  }
+}

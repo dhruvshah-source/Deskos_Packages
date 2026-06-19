@@ -1,0 +1,11 @@
+{
+  "buy": {
+    "code": "AAPL",
+    "drift": 20.93
+  },
+  "sell": {
+    "code": "MSFT",
+    "drift": -14.56
+  },
+  "drift": 20.93
+}

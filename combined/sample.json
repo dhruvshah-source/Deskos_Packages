@@ -1,0 +1,386 @@
+{
+    "updatesAndalerts": [
+        {
+            "alertID": "1780268406973",
+            "entryDatetime": "2026-06-01 00:00:06",
+            "sendByDateTime": "2026-06-01 00:10:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000001",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Long Momentum\", \"StockCode\": \"HSBA\", \"ExchangeCode\": \"LSE\", \"StockName\": \"HSBC Holdings\", \"HourlyHighs\": \"1,362.0 | 1,365.5 | 1,369.6\", \"PreviousClose\": \"1,358.0\", \"TodaysLow\": \"1,364.4\", \"YesterdaysOpen\": \"1,321.2\", \"CurrentPrice\": \"1,369.6\", \"PercentChangeFromClose\": \"+0.85%\", \"VolumePercentChangeVs10DayAvg\": \"-91.51%\", \"NewsFlowText\": \"Clean positive news flow (2 articles)\", \"BotName\": \"RI1021_FTSE100_TechIntel_Long_20_BPS_DailyEntryPoint_Bot\", \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000001"
+        },
+        {
+            "alertID": "178030595922842",
+            "entryDatetime": "2026-06-01 00:05:06",
+            "sendByDateTime": "2026-06-01 00:15:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "Maxatta",
+            "MessageType": "Alert",
+            "ModeID": "500001",
+            "intelID": "1000015",
+            "Message_JSON": "[\n     {\n         \"AlphaType\": \"Equity Intraday Long Momentum\",\n         \"StockCode\": \"HSBA\",\n         \"ExchangeCode\": \"LSE\",\n         \"StockName\": \"HSBC Holdings\",\n         \"HourlyHighs\": \"1,200.0 | 1,208.5 | 1,215.0\",\n         \"PreviousClose\": \"1,226.0\",\n         \"TodaysLow\": \"1,195.0\",\n         \"YesterdaysOpen\": \"1,210.0\",\n         \"CurrentPrice\": \"1,211.0\",\n         \"PercentChangeFromClose\": \"-1.22%\",\n         \"VolumePercentChangeVs10DayAvg\": \"0.00%\",\n         \"BotName\": \"RI1033_FTSE100_AMPosVolFinder_Long_20_BPS_IntraDay_Bot\",\n         \"generationTime\": \"010626 14:55\",\n         \"YesterdaysHi\": \"1,216.8\",\n         \"topSymbols\": \"HSBA | BARC | GSK | RIO | AHT\",\n         \"no_of_headlines\": 1,\n         \"average\": \"1,204.7\",\n         \"average_volume\": \"0.00\"\n     },\n     {\n         \"AlphaType\": \"Equity Intraday Long Momentum\",\n         \"StockCode\": \"BARC\",\n         \"ExchangeCode\": \"LSE\",\n         \"StockName\": \"Barclays\",\n         \"HourlyHighs\": \"411.0 | 414.0 | 418.0\",\n         \"PreviousClose\": \"415.0\",\n         \"TodaysLow\": \"405.0\",\n         \"YesterdaysOpen\": \"408.0\",\n         \"CurrentPrice\": \"412.0\",\n         \"PercentChangeFromClose\": \"-0.72%\",\n         \"VolumePercentChangeVs10DayAvg\": \"0.00%\",\n         \"BotName\": \"RI1033_FTSE100_AMPosVolFinder_Long_20_BPS_IntraDay_Bot\",\n         \"generationTime\": \"010626 14:55\",\n         \"YesterdaysHi\": \"418.4\",\n         \"topSymbols\": \"HSBA | BARC | GSK | RIO | AHT\",\n         \"no_of_headlines\": 1,\n         \"average\": \"411.7\",\n         \"average_volume\": \"0.00\"\n     },\n     {\n         \"AlphaType\": \"Equity Intraday Long Momentum\",\n         \"StockCode\": \"GSK\",\n         \"ExchangeCode\": \"LSE\",\n         \"StockName\": \"GSK\",\n         \"HourlyHighs\": \"1,779.0 | 1,782.0 | 1,792.0\",\n         \"PreviousClose\": \"1,790.0\",\n         \"TodaysLow\": \"1,765.0\",\n         \"YesterdaysOpen\": \"1,770.0\",\n         \"CurrentPrice\": \"1,784.0\",\n         \"PercentChangeFromClose\": \"-0.34%\",\n         \"VolumePercentChangeVs10DayAvg\": \"0.00%\",\n         \"BotName\": \"RI1033_FTSE100_AMPosVolFinder_Long_20_BPS_IntraDay_Bot\",\n         \"generationTime\": \"010626 14:55\",\n         \"YesterdaysHi\": \"1,809.5\",\n         \"topSymbols\": \"HSBA | BARC | GSK | RIO | AHT\",\n         \"no_of_headlines\": 1,\n         \"average\": \"1,779.7\",\n         \"average_volume\": \"0.00\"\n     },\n     {\n         \"AlphaType\": \"Equity Intraday Long Momentum\",\n         \"StockCode\": \"RIO\",\n         \"ExchangeCode\": \"LSE\",\n         \"StockName\": \"Rio Tinto\",\n         \"HourlyHighs\": \"5,378.0 | 5,385.0 | 5,400.0\",\n         \"PreviousClose\": \"5,388.0\",\n         \"TodaysLow\": \"5,340.0\",\n         \"YesterdaysOpen\": \"5,355.0\",\n         \"CurrentPrice\": \"5,390.0\",\n         \"PercentChangeFromClose\": \"0.04%\",\n         \"VolumePercentChangeVs10DayAvg\": \"0.00%\",\n         \"BotName\": \"RI1033_FTSE100_AMPosVolFinder_Long_20_BPS_IntraDay_Bot\",\n         \"generationTime\": \"010626 14:55\",\n         \"YesterdaysHi\": \"5,410.0\",\n         \"topSymbols\": \"HSBA | BARC | GSK | RIO | AHT\",\n         \"no_of_headlines\": 1,\n         \"average\": \"5,380.0\",\n         \"average_volume\": \"0.00\"\n     },\n     {\n         \"AlphaType\": \"Equity Intraday Long Momentum\",\n         \"StockCode\": \"AHT\",\n         \"ExchangeCode\": \"LSE\",\n         \"StockName\": \"Ashtead Group\",\n         \"HourlyHighs\": \"4,775.0 | 4,782.0 | 4,795.0\",\n         \"PreviousClose\": \"4,790.0\",\n         \"TodaysLow\": \"4,728.0\",\n         \"YesterdaysOpen\": \"4,740.0\",\n         \"CurrentPrice\": \"4,778.0\",\n         \"PercentChangeFromClose\": \"-0.25%\",\n         \"VolumePercentChangeVs10DayAvg\": \"0.00%\",\n         \"BotName\": \"RI1033_FTSE100_AMPosVolFinder_Long_20_BPS_IntraDay_Bot\",\n         \"generationTime\": \"010626 14:55\",\n         \"YesterdaysHi\": \"4,804.0\",\n         \"topSymbols\": \"HSBA | BARC | GSK | RIO | AHT\",\n         \"no_of_headlines\": 1,\n         \"average\": \"4,769.3\",\n         \"average_volume\": \"0.00\"\n     }\n ]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000015"
+        },
+        {
+            "alertID": "1780269005825",
+            "entryDatetime": "2026-06-01 00:10:05",
+            "sendByDateTime": "2026-06-01 00:20:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000002",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Short Momentum\", \"StockCode\": \"BARC\", \"ExchangeCode\": \"LSE\", \"StockName\": \"Barclays\", \"HourlyLows\": \"415.0 | 412.5 | 410.2\", \"PreviousClose\": \"420.0\", \"TodaysHigh\": \"417.5\", \"YesterdaysOpen\": \"422.0\", \"CurrentPrice\": \"410.2\", \"PercentChangeFromClose\": \"-2.33%\", \"VolumePercentChangeVs10DayAvg\": \"+14.20%\", \"NegativeNewsText\": \"Negative regulatory news (1 article)\", \"BotName\": \"RI1022_FTSE100_TechIntel_Short_20_BPS_DailyEntryPoint_Bot\", \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000002"
+        },
+        {
+            "alertID": "1780269305941",
+            "entryDatetime": "2026-06-01 00:15:05",
+            "sendByDateTime": "2026-06-01 00:25:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000003",
+            "Message_JSON": "[{\"symbol_name\": \"RELIANCE.BSE\", \"company_name\": \"Reliance Industries\", \"signalDate\": \"2026-06-01\", \"rsi_detail\": \"RSI held above 40 \\u2014 bullish divergence confirmed\", \"volume_spike\": \"182\", \"vwap_reclaimed\": \"2,945.50\", \"news_sentiment\": \"2.4\", \"sector_flow\": \"Energy sector rotation inflow detected\", \"candlestick_pattern\": \"Bullish engulfing on hourly\", \"time_skew\": \"Morning session bias long\", \"current_price\": \"2,958.00\", \"session_low\": \"2,910.00\", \"vwap\": \"2,945.50\", \"avg_20h_vol\": \"4,200,000\", \"current_hour_vol\": \"7,644,000\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000003"
+        },
+        {
+            "alertID": "1780269606017",
+            "entryDatetime": "2026-06-01 00:20:06",
+            "sendByDateTime": "2026-06-01 00:30:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000004",
+            "Message_JSON": "[{\"symbol_name\": \"TCS.BSE\", \"company_name\": \"Tata Consultancy Services\", \"signalDate\": \"2026-06-01\", \"rsi_detail\": \"RSI broke below 60 \\u2014 bearish divergence\", \"volume_spike\": \"182\", \"vwap_reclaimed\": \"2,945.50\", \"news_sentiment\": \"2.4\", \"sector_flow\": \"Energy sector rotation inflow detected\", \"candlestick_pattern\": \"Bullish engulfing on hourly\", \"time_skew\": \"Morning session bias long\", \"current_price\": \"3,820.00\", \"session_low\": \"3,780.00\", \"vwap\": \"2,945.50\", \"avg_20h_vol\": \"4,200,000\", \"current_hour_vol\": \"7,644,000\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000004"
+        },
+        {
+            "alertID": "1780269905937",
+            "entryDatetime": "2026-06-01 00:25:05",
+            "sendByDateTime": "2026-06-01 00:35:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000005",
+            "Message_JSON": "{\"timestamp\": \"2026-06-01 12:00\", \"FTSE100_5Min_daily_change\": \"1,240\", \"FTSE100_5Min_number_of_days\": \"365\", \"FTSE100_5Min_earliest_date\": \"2025-06-01\", \"FTSE100_5Min_latest_date\": \"2026-06-01\", \"FTSE100_Hourly_daily_change\": \"310\", \"FTSE100_Hourly_number_of_days\": \"365\", \"FTSE100_Hourly_earliest_date\": \"2025-06-01\", \"FTSE100_Hourly_latest_date\": \"2026-06-01\", \"FTSE100_Daily_daily_change\": \"100\", \"FTSE100_Daily_number_of_days\": \"365\", \"FTSE100_Daily_earliest_date\": \"2025-06-01\", \"FTSE100_Daily_latest_date\": \"2026-06-01\", \"FTSE100_News_daily_change\": \"87\", \"FTSE100_News_number_of_days\": \"365\", \"FTSE100_News_earliest_date\": \"2025-06-01\", \"FTSE100_News_latest_date\": \"2026-06-01\", \"Sensex_5Min_daily_change\": \"930\", \"Sensex_5Min_number_of_days\": \"300\", \"Sensex_5Min_earliest_date\": \"2025-08-01\", \"Sensex_5Min_latest_date\": \"2026-06-01\", \"Sensex_Hourly_daily_change\": \"240\", \"Sensex_Hourly_number_of_days\": \"300\", \"Sensex_Hourly_earliest_date\": \"2025-08-01\", \"Sensex_Hourly_latest_date\": \"2026-06-01\", \"Sensex_Daily_daily_change\": \"75\", \"Sensex_Daily_number_of_days\": \"300\", \"Sensex_Daily_earliest_date\": \"2025-08-01\", \"Sensex_Daily_latest_date\": \"2026-06-01\", \"Sensex_News_daily_change\": \"62\", \"Sensex_News_number_of_days\": \"300\", \"Sensex_News_earliest_date\": \"2025-08-01\", \"Sensex_News_latest_date\": \"2026-06-01\", \"SP500_5Min_daily_change\": \"1,100\", \"SP500_5Min_number_of_days\": \"280\", \"SP500_5Min_earliest_date\": \"2025-09-01\", \"SP500_5Min_latest_date\": \"2026-06-01\", \"SP500_Hourly_daily_change\": \"280\", \"SP500_Hourly_number_of_days\": \"280\", \"SP500_Hourly_earliest_date\": \"2025-09-01\", \"SP500_Hourly_latest_date\": \"2026-06-01\", \"SP500_Daily_daily_change\": \"90\", \"SP500_Daily_number_of_days\": \"280\", \"SP500_Daily_earliest_date\": \"2025-09-01\", \"SP500_Daily_latest_date\": \"2026-06-01\", \"SP500_News_daily_change\": \"71\", \"SP500_News_number_of_days\": \"280\", \"SP500_News_earliest_date\": \"2025-09-01\", \"SP500_News_latest_date\": \"2026-06-01\", \"FX_currency_daily_change\": \"45\", \"FX_currency_number_of_days\": \"365\", \"FX_currency_earliest_date\": \"2025-06-01\", \"FX_currency_latest_date\": \"2026-06-01\", \"total_rows\": \"12,450,000\", \"daily_change\": \"4,300\"}",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000005"
+        },
+        {
+            "alertID": "1780270206333",
+            "entryDatetime": "2026-06-01 00:30:06",
+            "sendByDateTime": "2026-06-01 00:40:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000006",
+            "Message_JSON": "{\"RI1021Emoji\": \"\\ud83d\\udfe2\", \"RI1021_BPSSum\": \"+480\", \"RI1021_Intels\": \"24\", \"RI1021_IntelPercent\": \"75\", \"RI1021_Start\": \"2025-09-01\", \"RI1021_LastSignal\": \"2026-05-30\", \"RI1022Emoji\": \"\\ud83d\\udfe2\", \"RI1022_BPSSum\": \"+320\", \"RI1022_Intels\": \"18\", \"RI1022_IntelPercent\": \"67\", \"RI1022_Start\": \"2025-09-01\", \"RI1022_LastSignal\": \"2026-05-29\", \"RI1023Emoji\": \"\\ud83d\\udfe1\", \"RI1023_BPSSum\": \"+150\", \"RI1023_Intels\": \"6\", \"RI1023_IntelPercent\": \"50\", \"RI1023_Start\": \"2025-10-01\", \"RI1023_LastSignal\": \"2026-05-15\", \"RI1024Emoji\": \"\\ud83d\\udd34\", \"RI1024_BPSSum\": \"-40\", \"RI1024_Intels\": \"5\", \"RI1024_IntelPercent\": \"40\", \"RI1024_Start\": \"2025-10-01\", \"RI1024_LastSignal\": \"2026-04-20\", \"RI1025Emoji\": \"\\ud83d\\udfe2\", \"RI1025_BPSSum\": \"+260\", \"RI1025_Intels\": \"14\", \"RI1025_IntelPercent\": \"71\", \"RI1025_Start\": \"2025-11-01\", \"RI1025_LastSignal\": \"2026-05-28\", \"RI1026Emoji\": \"\\ud83d\\udfe1\", \"RI1026_BPSSum\": \"+80\", \"RI1026_Intels\": \"10\", \"RI1026_IntelPercent\": \"60\", \"RI1026_Start\": \"2025-11-01\", \"RI1026_LastSignal\": \"2026-05-22\", \"RI1027Emoji\": \"\\ud83d\\udfe2\", \"RI1027_BPSSum\": \"+400\", \"RI1027_Intels\": \"8\", \"RI1027_IntelPercent\": \"75\", \"RI1027_Start\": \"2025-12-01\", \"RI1027_LastSignal\": \"2026-05-20\", \"RI1028Emoji\": \"\\ud83d\\udd34\", \"RI1028_BPSSum\": \"-20\", \"RI1028_Intels\": \"4\", \"RI1028_IntelPercent\": \"25\", \"RI1028_Start\": \"2025-12-01\", \"RI1028_LastSignal\": \"2026-04-10\", \"RI1029Emoji\": \"\\ud83d\\udfe2\", \"RI1029_BPSSum\": \"+540\", \"RI1029_Intels\": \"22\", \"RI1029_IntelPercent\": \"77\", \"RI1029_Start\": \"2026-01-01\", \"RI1029_LastSignal\": \"2026-05-31\", \"RI1030Emoji\": \"\\ud83d\\udfe1\", \"RI1030_BPSSum\": \"+100\", \"RI1030_Intels\": \"12\", \"RI1030_IntelPercent\": \"58\", \"RI1030_Start\": \"2026-01-01\", \"RI1030_LastSignal\": \"2026-05-27\", \"RI1031Emoji\": \"\\ud83d\\udfe2\", \"RI1031_BPSSum\": \"+620\", \"RI1031_Intels\": \"9\", \"RI1031_IntelPercent\": \"78\", \"RI1031_Start\": \"2026-02-01\", \"RI1031_LastSignal\": \"2026-05-25\", \"RI1032Emoji\": \"\\ud83d\\udd34\", \"RI1032_BPSSum\": \"-60\", \"RI1032_Intels\": \"7\", \"RI1032_IntelPercent\": \"43\", \"RI1032_Start\": \"2026-02-01\", \"RI1032_LastSignal\": \"2026-04-30\", \"generationTime\": \"010626 12:00\"}",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000006"
+        },
+        {
+            "alertID": "1780270505209",
+            "entryDatetime": "2026-06-01 00:35:05",
+            "sendByDateTime": "2026-06-01 00:45:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000007",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Long Momentum\", \"StockCode\": \"RELIANCE\", \"ExchangeCode\": \"BSE\", \"StockName\": \"Reliance Industries\", \"HourlyHighs\": \"2,940.0 | 2,948.5 | 2,958.0\", \"PreviousClose\": \"2,920.0\", \"TodaysLow\": \"1,364.4\", \"YesterdaysOpen\": \"1,321.2\", \"CurrentPrice\": \"2,958.00\", \"PercentChangeFromClose\": \"+1.30%\", \"VolumePercentChangeVs10DayAvg\": \"-91.51%\", \"NewsFlowText\": \"Clean positive news flow (2 articles)\", \"BotName\": \"RI1025_BSE30_TechIntel_Long_20_BPS_DailyEntryPoint_Bot\", \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000007"
+        },
+        {
+            "alertID": "1780270806237",
+            "entryDatetime": "2026-06-01 00:40:06",
+            "sendByDateTime": "2026-06-01 00:50:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000008",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Short Momentum\", \"StockCode\": \"TATASTEEL\", \"ExchangeCode\": \"BSE\", \"StockName\": \"Tata Steel\", \"HourlyLows\": \"143.0 | 141.2 | 138.5\", \"PreviousClose\": \"145.0\", \"TodaysHigh\": \"143.8\", \"YesterdaysOpen\": \"422.0\", \"CurrentPrice\": \"138.50\", \"PercentChangeFromClose\": \"-2.33%\", \"VolumePercentChangeVs10DayAvg\": \"+14.20%\", \"NegativeNewsText\": \"Negative regulatory news (1 article)\", \"BotName\": \"RI1026_BSE30_TechIntel_Short_20_BPS_DailyEntryPoint_Bot\", \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000008"
+        },
+        {
+            "alertID": "1780271105933",
+            "entryDatetime": "2026-06-01 00:45:05",
+            "sendByDateTime": "2026-06-01 00:55:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000009",
+            "Message_JSON": "[{\"symbol_name\": \"RELIANCE.BSE\", \"company_name\": \"Reliance Industries\", \"signalDate\": \"2026-06-01\", \"rsi_detail\": \"RSI held above 40 \\u2014 bullish divergence confirmed\", \"volume_spike\": \"182\", \"vwap_reclaimed\": \"2,945.50\", \"news_sentiment\": \"2.4\", \"sector_flow\": \"Energy sector rotation inflow detected\", \"candlestick_pattern\": \"Bullish engulfing on hourly\", \"time_skew\": \"Morning session bias long\", \"current_price\": \"2,958.00\", \"session_low\": \"2,910.00\", \"vwap\": \"2,945.50\", \"avg_20h_vol\": \"4,200,000\", \"current_hour_vol\": \"7,644,000\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000009"
+        },
+        {
+            "alertID": "1780271405989",
+            "entryDatetime": "2026-06-01 00:50:05",
+            "sendByDateTime": "2026-06-01 01:00:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000010",
+            "Message_JSON": "[{\"symbol_name\": \"WIPRO.BSE\", \"company_name\": \"Wipro\", \"signalDate\": \"2026-06-01\", \"rsi_detail\": \"RSI broke below 55 \\u2014 bearish divergence confirmed\", \"volume_spike\": \"182\", \"vwap_reclaimed\": \"2,945.50\", \"news_sentiment\": \"2.4\", \"sector_flow\": \"Energy sector rotation inflow detected\", \"candlestick_pattern\": \"Bullish engulfing on hourly\", \"time_skew\": \"Morning session bias long\", \"current_price\": \"2,958.00\", \"session_low\": \"2,910.00\", \"vwap\": \"2,945.50\", \"avg_20h_vol\": \"4,200,000\", \"current_hour_vol\": \"7,644,000\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000010"
+        },
+        {
+            "alertID": "1780271705733",
+            "entryDatetime": "2026-06-01 00:55:05",
+            "sendByDateTime": "2026-06-01 01:05:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000011",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Short Momentum\", \"StockCode\": \"NVDA\", \"ExchangeCode\": \"NASDAQ\", \"StockName\": \"NVIDIA Corporation\", \"HourlyLows\": \"122.0 | 120.5 | 118.4\", \"PreviousClose\": \"124.8\", \"TodaysHigh\": \"122.5\", \"YesterdaysOpen\": \"422.0\", \"CurrentPrice\": \"118.40\", \"PercentChangeFromClose\": \"-2.33%\", \"VolumePercentChangeVs10DayAvg\": \"+14.20%\", \"NegativeNewsText\": \"Negative regulatory news (1 article)\", \"BotName\": \"RI1030_SP500_TechIntel_Short_20_BPS_DailyEntryPoint_Bot\", \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000011"
+        },
+        {
+            "alertID": "1780272007526",
+            "entryDatetime": "2026-06-01 01:00:07",
+            "sendByDateTime": "2026-06-01 01:10:07",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000012",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Long Momentum\", \"StockCode\": \"AAPL\", \"ExchangeCode\": \"NASDAQ\", \"StockName\": \"Apple Inc\", \"HourlyHighs\": \"195.0 | 196.8 | 198.45\", \"PreviousClose\": \"194.20\", \"TodaysLow\": \"1,364.4\", \"YesterdaysOpen\": \"1,321.2\", \"CurrentPrice\": \"198.45\", \"PercentChangeFromClose\": \"+2.19%\", \"VolumePercentChangeVs10DayAvg\": \"-91.51%\", \"NewsFlowText\": \"Clean positive news flow (2 articles)\", \"BotName\": \"RI1029_SP500_TechIntel_Long_20_BPS_DailyEntryPoint_Bot\", \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000012"
+        },
+        {
+            "alertID": "1780272306089",
+            "entryDatetime": "2026-06-01 01:05:06",
+            "sendByDateTime": "2026-06-01 01:15:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000013",
+            "Message_JSON": "[{\"symbol_name\": \"MSFT\", \"company_name\": \"Microsoft\", \"signalDate\": \"2026-06-01\", \"rsi_detail\": \"RSI held above 40 \\u2014 bullish divergence confirmed\", \"volume_spike\": \"182\", \"vwap_reclaimed\": \"429.90\", \"news_sentiment\": \"2.4\", \"sector_flow\": \"Energy sector rotation inflow detected\", \"candlestick_pattern\": \"Bullish engulfing on hourly\", \"time_skew\": \"Morning session bias long\", \"current_price\": \"432.50\", \"session_low\": \"425.80\", \"vwap\": \"429.90\", \"avg_20h_vol\": \"4,200,000\", \"current_hour_vol\": \"7,644,000\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000013"
+        },
+        {
+            "alertID": "1780272606341",
+            "entryDatetime": "2026-06-01 01:10:06",
+            "sendByDateTime": "2026-06-01 01:20:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000015",
+            "Message_JSON": "[{\"AlphaType\": \"Equity Intraday Long Momentum\", \"StockCode\": \"HSBA\", \"ExchangeCode\": \"LSE\", \"StockName\": \"HSBC Holdings\", \"CurrentPrice\": \"1,369.6\", \"PercentChangeFromClose\": \"+0.85%\", \"VolumePercentChangeVs10DayAvg\": \"-91.51%\", \"YesterdaysHi\": \"1,216.8\", \"average\": \"1,365.2\", \"average_volume\": \"33,604,589.26\", \"no_of_headlines\": 1, \"generationTime\": \"010626 12:15\"}]",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000015"
+        },
+        {
+            "alertID": "1780272905801",
+            "entryDatetime": "2026-06-01 01:15:05",
+            "sendByDateTime": "2026-06-01 01:25:05",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000017",
+            "Message_JSON": "{\"BotName\": \"INFRA1006 Situation Analysis Bot\", \"startDate\": \"2025-06-01\", \"endDate\": \"2026-06-01\", \"duration\": \"12 months\", \"assetName\": \"HSBC Holdings\", \"assetID\": \"100000043\", \"occurrences\": \"24\", \"clusteringInfo\": \"VMR=0.82 (slight clustering)\", \"side\": \"Long\", \"closedPositive\": \"18 / 24\", \"averageBestReturn\": \"+28.4 BPS\", \"averageNegDrawdown\": \"-8.2 BPS\", \"medianReturn\": \"+22.0 BPS\", \"winRatePostSignal\": \"75.0%\", \"avgDaysToMaxMove\": \"0.4\", \"avgVolatility\": \"18.6 BPS\", \"maxHistDrawdown\": \"-34.0 BPS\", \"FTSERelativePerformance\": \"+6.2%\", \"generationTime\": \"010626 08:00\"}",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000017"
+        },
+        {
+            "alertID": "1780273206173",
+            "entryDatetime": "2026-06-01 01:20:06",
+            "sendByDateTime": "2026-06-01 01:30:06",
+            "Status": "Unsent",
+            "UserID": "100000000001",
+            "UserFirstName": "TradingIntel",
+            "MessageType": "Alert",
+            "ModeID": "10000001",
+            "intelID": "1000022",
+            "Message_JSON": "{\"StockCode\": \"AZN\", \"StockName\": \"AstraZeneca\", \"ExchangeCode\": \"LSE\", \"RelStrength\": \"1.24\", \"SlopeDirection\": \"positive\", \"VWAPGapPercent\": \"0.48\", \"ClosePrice\": \"12,450.0\", \"VWAP\": \"12,390.5\", \"IndexRS\": \"+1.8% vs FTSE100\", \"Sector\": \"Healthcare\", \"SectorROC\": \"2.3\", \"ZScore\": \"1.87\", \"CurrentPrice\": \"12,450.0\", \"BotName\": \"RI2001 FTSE100 SyncSector Long Bot\", \"GenerationTime\": \"010626 11:45\"}",
+            "userTelegramID": "7419215593",
+            "emailID": "",
+            "timeSent": "",
+            "messageTemplateID": "100000022"
+        }
+    ],
+    "templates": [
+        {
+            "messageTemplateID": 100000001,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "\n🚨 *{StockCode} ( {StockName}, {ExchangeCode}) {AlphaType} Intel Alert.*  Upward momentum:\n  \n ✅ 3 higher hourly highs:  \n {HourlyHighs}  \n ✅ {NewsFlowText}  \n ✅ Low open volatility (<10bps from prev. close at {PreviousClose})  \n ✅ Today’s low: {TodaysLow} > Yesterday’s open: {YesterdaysOpen}  \n  \n 📈 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)  \n 📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg  \n  \n 🟢 Intel: Long momentum continuation in play\n \n 🔔 _Generated by *RI1021 FTSE100 TechIntel Long 20 BPS DailyEntryPoint Bot*_\n 🕒 _At {generationTime}_\n ",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000002,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "\n🚨 *{StockCode} ( {StockName}, {ExchangeCode}) {AlphaType} Intel Alert.*  Downward momentum:\n \n 🔻 3 lower hourly lows:\n {HourlyLows}\n 🔻 {NegativeNewsText}\n 🔻 Weak open (gap down >10bps from prev. close at {PreviousClose})\n 🔻 Today’s high: {TodaysHigh} < Yesterday’s open: {YesterdaysOpen}\n \n 📉 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)\n 📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg\n \n 🔴 Intel: Short momentum continuation in play\n \n 🔔 _Generated by RI1022 FTSE100 TechIntel Short 20 BPS DailyEntryPoint Bot_\n 🕒 _At {generationTime}_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000003,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "📈 *Trading Intel Alert – {symbol_name}*\n  {company_name} ({symbol_name}) has triggered a *FULL BULLISH INTELLIGENCE STACK* as of *[{signalDate}]*:\n  \n  🧠 *Intel Summary:*\n  • *Price Action:* Bullish divergence — price made a new low, but {rsi_detail}  \n  • *Volume Spike:* {volume_spike}% vs 20-hour average | VWAP reclaimed: £{vwap_reclaimed}  \n  • *News Sentiment:* {news_sentiment}σ surprise (6hr VADER sentiment)  \n  • *Sector Flow:* {sector_flow}  \n  • *Candlestick Pattern:* {candlestick_pattern}  \n  • *Time Skew Advantage:* {time_skew}  \n  \n  📊 *Price Snapshot:*  \n  • *Current Price:* £{current_price}  \n  • *Session Low:* £{session_low}  \n  • *VWAP:* £{vwap}  \n  • *20H Avg Volume:* {avg_20h_vol} | *Current Hour Volume:* {current_hour_vol}  \n  \n  ✅ *All core signals aligned — high-confidence long bias*\n  \n  🔔 _Generated by RI1023 FTSE100 MacroNewsIntel Long 100 BPS WeeklyEntryPoint Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000004,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "📉 *Trading Intel Alert – {symbol_name}*  \n  {company_name} ({symbol_name}) has triggered a *FULL BEARISH INTELLIGENCE STACK* as of *[{signalDate}]*:\n  \n  🧠 *Intel Summary:*  \n  • *Price Action:* Bearish divergence — price made a new high, but {rsi_detail}  \n  • *Volume Spike:* {volume_spike}% vs 20-hour average | VWAP rejected: £{vwap_reclaimed}  \n  • *News Sentiment:* {news_sentiment}σ shock (6hr VADER sentiment)  \n  • *Sector Flow:* {sector_flow}  \n  • *Candlestick Pattern:* {candlestick_pattern}  \n  • *Time Skew Disadvantage:* {time_skew}  \n  \n  📊 *Price Snapshot:*  \n  • *Current Price:* £{current_price}  \n  • *Session High:* £{session_low}  \n  • *VWAP:* £{vwap}  \n  • *20H Avg Volume:* {avg_20h_vol} | *Current Hour Volume:* {current_hour_vol}  \n  \n  ⚠️ *All core signals aligned — high-conviction short bias*\n  \n  🔔 _Generated by RI1024 FTSE100 MacroNewsIntel Short 100 BPS WeeklyEntryPoint Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000005,
+            "messageTemplateName": "DataBotsStats",
+            "messageTemplate": "Market Data Summary ({timestamp} UTC)\n \n *FTSE100*\n 5Min Bar Data (🔼+{FTSE100_5Min_daily_change})\n \t{FTSE100_5Min_number_of_days} days | {FTSE100_5Min_earliest_date} {FTSE100_5Min_latest_date}\n Hourly Bars (🔼+{FTSE100_Hourly_daily_change})\n \t{FTSE100_Hourly_number_of_days} days | {FTSE100_Hourly_earliest_date} {FTSE100_Hourly_latest_date}\n Daily Bars (🔼+{FTSE100_Daily_daily_change})\n \t{FTSE100_Daily_number_of_days} days | {FTSE100_Daily_earliest_date} {FTSE100_Daily_latest_date}\n News Articles (🔼+{FTSE100_News_daily_change})\n \t{FTSE100_News_number_of_days} days | {FTSE100_News_earliest_date} {FTSE100_News_latest_date}\n \n *Sensex*\n 5Min Bars (🔼+{Sensex_5Min_daily_change})\n \t{Sensex_5Min_number_of_days} days | {Sensex_5Min_earliest_date} {Sensex_5Min_latest_date}\n 1Hour Bars (🔼+{Sensex_Hourly_daily_change})\n \t{Sensex_Hourly_number_of_days} days | {Sensex_Hourly_earliest_date} {Sensex_Hourly_latest_date}\n Daily Bars (🔼+{Sensex_Daily_daily_change})\n \t{Sensex_Daily_number_of_days} days | {Sensex_Daily_earliest_date} {Sensex_Daily_latest_date}\n News Articles (🔼+{Sensex_News_daily_change})\n \t{Sensex_News_number_of_days} days | {Sensex_News_earliest_date} {Sensex_News_latest_date}\n \n *S&P500*\n 5Min Bars (🔼+{SP500_5Min_daily_change})\n \t{SP500_5Min_number_of_days} days | {SP500_5Min_earliest_date} {SP500_5Min_latest_date}\n 1Hour Bars (🔼+{SP500_Hourly_daily_change})\n \t{SP500_Hourly_number_of_days} days | {SP500_Hourly_earliest_date} {SP500_Hourly_latest_date}\n Daily Bars (🔼+{SP500_Daily_daily_change})\n \t{SP500_Daily_number_of_days} days | {SP500_Daily_earliest_date} {SP500_Daily_latest_date}\n News Articles (🔼+{SP500_News_daily_change})\n \t{SP500_News_number_of_days} days | {SP500_News_earliest_date} {SP500_News_latest_date}\n \n *FXCurrency*\n Daily Details (🔼+{FX_currency_daily_change})\n \t{FX_currency_number_of_days} days | {FX_currency_earliest_date} {FX_currency_latest_date}\n  \n Total Rows: {total_rows} (🔼+{daily_change} in last 24h)\n 🔔 _Generated by INFRA1001 Data DB Stats Reporter Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000006,
+            "messageTemplateName": "IntelligencePerformance",
+            "messageTemplate": " 📊 Intelligence Performance\n\n {RI1021Emoji} RI1021 FTSE100 TechIntel Long 20 BPS DailyEntryPoint Bot\n    BPSSum: {RI1021_BPSSum} | Intels: {RI1021_Intels} ({RI1021_IntelPercent}%) | Start: {RI1021_Start} | Last Signal: {RI1021_LastSignal}\n {RI1022Emoji} RI1022 FTSE100 TechIntel Short 20 BPS DailyEntryPoint Bot\n    BPSSum: {RI1022_BPSSum} | Intels: {RI1022_Intels} ({RI1022_IntelPercent}%) | Start: {RI1022_Start} | Last Signal: {RI1022_LastSignal}\n {RI1023Emoji} RI1023 FTSE100 MacroNewsIntel Long 100 BPS WeeklyEntryPoint Bot\n    BPSSum: {RI1023_BPSSum} | Intels: {RI1023_Intels} ({RI1023_IntelPercent}%) | Start: {RI1023_Start} | Last Signal: {RI1023_LastSignal}\n {RI1024Emoji} RI1024 FTSE100 MacroNewsIntel Short 100 BPS WeeklyEntryPoint Bot\n    BPSSum: {RI1024_BPSSum} | Intels: {RI1024_Intels} ({RI1024_IntelPercent}%) | Start: {RI1024_Start} | Last Signal: {RI1024_LastSignal}\n {RI1025Emoji} RI1025 BSE30 TechIntel Long 20 BPS DailyEntryPoint Bot\n    BPSSum: {RI1025_BPSSum} | Intels: {RI1025_Intels} ({RI1025_IntelPercent}%) | Start: {RI1025_Start} | Last Signal: {RI1025_LastSignal}\n {RI1026Emoji} RI1026 BSE30 TechIntel Short 20 BPS DailyEntryPoint Bot\n    BPSSum: {RI1026_BPSSum} | Intels: {RI1026_Intels} ({RI1026_IntelPercent}%) | Start: {RI1026_Start} | Last Signal: {RI1026_LastSignal}\n {RI1027Emoji} RI1027 BSE30 MacroNewsIntel Long 100 BPS WeeklyEntryPoint Bot\n    BPSSum: {RI1027_BPSSum} | Intels: {RI1027_Intels} ({RI1027_IntelPercent}%) | Start: {RI1027_Start} | Last Signal: {RI1027_LastSignal}\n {RI1028Emoji} RI1028 BSE30 MacroNewsIntel Short 100 BPS WeeklyEntryPoint Bot\n    BPSSum: {RI1028_BPSSum} | Intels: {RI1028_Intels} ({RI1028_IntelPercent}%) | Start: {RI1028_Start} | Last Signal: {RI1028_LastSignal}\n {RI1029Emoji} RI1029 SP500 TechIntel Long 20 BPS DailyEntryPoint Bot\n    BPSSum: {RI1029_BPSSum} | Intels: {RI1029_Intels} ({RI1029_IntelPercent}%) | Start: {RI1029_Start} | Last Signal: {RI1029_LastSignal}\n {RI1030Emoji} RI1030 SP500 TechIntel Short 20 BPS DailyEntryPoint Bot\n    BPSSum: {RI1030_BPSSum} | Intels: {RI1030_Intels} ({RI1030_IntelPercent}%) | Start: {RI1030_Start} | Last Signal: {RI1030_LastSignal}\n {RI1031Emoji} RI1031 SP500 MacroNewsIntel Long 100 BPS WeeklyEntryPoint Bot\n    BPSSum: {RI1031_BPSSum} | Intels: {RI1031_Intels} ({RI1031_IntelPercent}%) | Start: {RI1031_Start} | Last Signal: {RI1031_LastSignal}\n {RI1032Emoji} RI1032 SP500 MacroNewsIntel Short 100 BPS WeeklyEntryPoint Bot\n    BPSSum: {RI1032_BPSSum} | Intels: {RI1032_Intels} ({RI1032_IntelPercent}%) | Start: {RI1032_Start} | Last Signal: {RI1032_LastSignal}\n\n🔔 _Generated by RI2003 Daily Intel Evaluation Report Bot_\n🕒 _At {generationTime}_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000007,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "\n🚨 *{StockCode} ( {StockName}, {ExchangeCode}) {AlphaType} Intel Alert.*  Upward momentum:\n \n ✅ 3 higher hourly highs:  \n {HourlyHighs}  \n ✅ {NewsFlowText}  \n ✅ Low open volatility (<10bps from prev. close at {PreviousClose})  \n ✅ Today’s low: {TodaysLow} > Yesterday’s open: {YesterdaysOpen}  \n \n 📈 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)  \n 📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg  \n \n 🟢 Intel: Long momentum continuation in play\n \n 🔔 Generated by RI1025 BSE30 TechIntel Long 20 BPS DailyEntryPoint Bot\n 🕒 At {generationTime}",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000008,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "\n🚨 *{StockCode} ( {StockName}, {ExchangeCode}) {AlphaType} Intel Alert.*  Downward momentum:\n \n 🔻 3 lower hourly lows:\n {HourlyLows}\n 🔻 {NegativeNewsText}\n 🔻 Weak open (gap down >10bps from prev. close at {PreviousClose})\n 🔻 Today’s high: {TodaysHigh} < Yesterday’s open: {YesterdaysOpen}\n \n 📉 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)\n 📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg\n \n 🔴 Intel: Short momentum continuation in play\n \n 🔔 Generated by RI1026 BSE30 TechIntel Short 20 BPS DailyEntryPoint Bot\n 🕒 At {generationTime}",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000009,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "📈 *Trading Intel Alert – {symbol_name}*\n   {company_name} ({symbol_name}) has triggered a *FULL BULLISH INTELLIGENCE STACK* as of *[{signalDate}]*:\n   \n   🧠 *Intel Summary:*\n   • *Price Action:* Bullish divergence — price made a new low, but {rsi_detail}  \n   • *Volume Spike:* {volume_spike}% vs 20-hour average | VWAP reclaimed: ₹{vwap_reclaimed}  \n   • *News Sentiment:* {news_sentiment}σ surprise (6hr VADER sentiment)  \n   • *Sector Flow:* {sector_flow}  \n   • *Candlestick Pattern:* {candlestick_pattern}  \n   • *Time Skew Advantage:* {time_skew}  \n   \n   📊 *Price Snapshot:*  \n   • *Current Price:* ₹{current_price}  \n   • *Session Low:* ₹{session_low}  \n   • *VWAP:* ₹{vwap}  \n   • *20H Avg Volume:* {avg_20h_vol} | *Current Hour Volume:* {current_hour_vol}  \n   \n   ✅ *All core signals aligned — high-confidence long bias*\n   \n   🔔 _Generated by RI1027 BSE30 MacroNewsIntel Long 100 BPS WeeklyEntryPoint Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000010,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "📉 *Trading Intel Alert – {symbol_name}*  \n   {company_name} ({symbol_name}) has triggered a *FULL BEARISH INTELLIGENCE STACK* as of *[{signalDate}]*:\n   \n   🧠 *Intel Summary:*  \n   • *Price Action:* Bearish divergence — price made a new high, but {rsi_detail}  \n   • *Volume Spike:* {volume_spike}% vs 20-hour average | VWAP rejected: ₹{vwap_reclaimed}  \n   • *News Sentiment:* {news_sentiment}σ shock (6hr VADER sentiment)  \n   • *Sector Flow:* {sector_flow}  \n   • *Candlestick Pattern:* {candlestick_pattern}  \n   • *Time Skew Disadvantage:* {time_skew}  \n   \n   📊 *Price Snapshot:*  \n   • *Current Price:* ₹{current_price}  \n   • *Session High:* ₹{session_low}  \n   • *VWAP:* ₹{vwap}  \n   • *20H Avg Volume:* {avg_20h_vol} | *Current Hour Volume:* {current_hour_vol}  \n   \n   ⚠️ *All core signals aligned — high-conviction short bias*\n   \n   🔔 _Generated by RI1028 BSE30 MacroNewsIntel Short 100 BPS WeeklyEntryPoint Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000011,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "🚨 *{StockCode} ( {StockName}, {ExchangeCode}) {AlphaType} Intel Alert.*  Downward momentum:\n\n🔻 3 lower hourly lows:\n{HourlyLows}\n🔻 Negative or cautious news flow\n🔻 Weak open (gap down >10bps from prev. close at {PreviousClose})\n🔻 Today’s high: {TodaysHigh} < Yesterday’s open: {YesterdaysOpen}\n\n📉 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)\n📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg\n\n🔴 Intel: Short momentum continuation in play\n\n🔔 Generated by RI1026 SP500 TechIntel Short 20 BPS DailyEntryPoint Bot\n🕒 At {generationTime}",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000012,
+            "messageTemplateName": "RI_SP500_L_Momentum",
+            "messageTemplate": "🚨 *{StockCode} ( {StockName}, {ExchangeCode}) {AlphaType} Intel Alert.*  Upward momentum:\n\n✅ 3 higher hourly highs:  \n{HourlyHighs}  \n✅ Clean, positive news flow  \n✅ Low open volatility (<10bps from prev. close at {PreviousClose})  \n✅ Today’s low: {TodaysLow} > Yesterday’s open: {YesterdaysOpen}  \n\n📈 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)  \n📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg  \n\n🟢 Intel: Long momentum continuation in play\n\n🔔 _Generated by RI1029 SP500 TechIntel Long 20 BPS DailyEntryPoint Bot_\n🕒 _At {generationTime}_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000013,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "📈 *Trading Intel Alert – {symbol_name}*\n   {company_name} ({symbol_name}) has triggered a *FULL BULLISH INTELLIGENCE STACK* as of *[{signalDate}]*:\n   \n   🧠 *Intel Summary:*\n   • *Price Action:* Bullish divergence — price made a new low, but {rsi_detail}  \n   • *Volume Spike:* {volume_spike}% vs 20-hour average | VWAP reclaimed: ${vwap_reclaimed}  \n   • *News Sentiment:* {news_sentiment}σ surprise (6hr VADER sentiment)  \n   • *Sector Flow:* {sector_flow}  \n   • *Candlestick Pattern:* {candlestick_pattern}  \n   • *Time Skew Advantage:* {time_skew}  \n   \n   📊 *Price Snapshot:*  \n   • *Current Price:* ${current_price}  \n   • *Session Low:* ${session_low}  \n   • *VWAP:* ${vwap}  \n   • *20H Avg Volume:* {avg_20h_vol} | *Current Hour Volume:* {current_hour_vol}  \n   \n   ✅ *All core signals aligned — high-confidence long bias*\n   \n   🔔 _Generated by RI1031 SP500 MacroNewsIntel Long 100 BPS WeeklyEntryPoint Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000014,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "📉 *Trading Intel Alert – {symbol_name}*  \n    {company_name} ({symbol_name}) has triggered a *FULL BEARISH INTELLIGENCE STACK* as of *[{signalDate}]*:\n    \n    🧠 *Intel Summary:*  \n    • *Price Action:* Bearish divergence — price made a new high, but {rsi_detail}  \n    • *Volume Spike:* {volume_spike}% vs 20-hour average | VWAP rejected: ${vwap_reclaimed}  \n    • *News Sentiment:* {news_sentiment}σ shock (6hr VADER sentiment)  \n    • *Sector Flow:* {sector_flow}  \n    • *Candlestick Pattern:* {candlestick_pattern}  \n    • *Time Skew Disadvantage:* {time_skew}  \n    \n    📊 *Price Snapshot:*  \n    • *Current Price:* ${current_price}  \n    • *Session High:* ${session_low}  \n    • *VWAP:* ${vwap}  \n    • *20H Avg Volume:* {avg_20h_vol} | *Current Hour Volume:* {current_hour_vol}  \n    \n    ⚠️ *All core signals aligned — high-conviction short bias*\n    \n    🔔 _Generated by RI1032 SP500 MacroNewsIntel Short 100 BPS WeeklyEntryPoint Bot_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000015,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": "🚨 * {AlphaType} Intel Alert.\n \n \t{StockCode} ({StockName}, {ExchangeCode})* :\n   \n  ✅ FTSE100 50%+ Positive by 09:00 (Average: {average})  \n  ✅ Asset news flows are positive or neutral ({no_of_headlines} Articles)\n  ✅ LastPx ({CurrentPrice}) 30 bps < Yesterday Hi({YesterdaysHi})\n  📈 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)  \n  📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg ({average_volume}) \n   \n  🟢 Intel: Long momentum intraday continuation in play\n  \n  🔔 _Generated by RI1033 FTSE100 AMPosVolFinder Long 20 BPS IntraDay Bot_\n  🕒 _At {generationTime}_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000016,
+            "messageTemplateName": "EquitySecuritiesRIIntel_A",
+            "messageTemplate": " 🚨 * {AlphaType} Intel Alert.\n  \n \t{StockCode} ( {StockName}, {ExchangeCode})* :\n   \n  🔻 FTSE100 50%+ Negative by 09:00 (Average: {average}) \n  🔻 Asset news flows are negative ({no_of_headlines} Articles)  \n  🔻 LastPx ({CurrentPrice}) 30 bps > Yesterday Low ({YesterdaysLow})  \n  📉 Current Price: {CurrentPrice} ({PercentChangeFromClose} from yesterday’s close)  \n  📊 Volume: {VolumePercentChangeVs10DayAvg} vs 10-day avg ({average_volume}) \n   \n  🔴 Intel: Short momentum intraday continuation in play\n  \n  🔔 _Generated by RI1034 FTSE100 AMNegVolFinder Short 20 BPS IntraDay Bot_\n  🕒 _At {generationTime}_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000017,
+            "messageTemplateName": "SituationalAnalysisBot",
+            "messageTemplate": "Intel: {BotName}\n Date Range: {startDate} – {endDate} ({duration})\n \n Asset: {assetName} ({assetID})\n Intel Observations: {occurrences}\n Clustering (VMR): {clusteringInfo}\n \n 🔹 Alpha Type: {side}\n ✅ Closed Positive: {closedPositive}\n 📈 Avg Best Return: {averageBestReturn}\n 📉 Avg Neg Drawdown: {averageNegDrawdown}\n 📊 Median Return: {medianReturn}\n 🏆 Win Rate Post-Signal: {winRatePostSignal}\n 📆 Avg Days to Max Move: {avgDaysToMaxMove}\n 📊 Avg Volatility: {avgVolatility}\n 📉 Max Hist Drawdown: {maxHistDrawdown}\n 🇬🇧 FTSE Rel. Performance: {FTSERelativePerformance}\n \n 🔔 _Generated by INFRA1006 Situation Analysis Bot_\n 🕒 _At {generationTime}_",
+            "messageMode": "Telegram"
+        },
+        {
+            "messageTemplateID": 100000022,
+            "messageTemplateName": "SyncSectorBot_LongMomentum",
+            "messageTemplate": "🚨 *{StockCode} ({StockName}, {ExchangeCode}) Intel Alert – Upward Momentum*\n\n   ✅ Outperforming sector peers – Rel.Str {RelStrength}, slope {SlopeDirection}  \n   ✅ Trading above VWAP by {VWAPGapPercent}% (Close {ClosePrice} vs {VWAP})  \n   ✅ Beating the index trend ({IndexRS})  \n   ✅ Sector tailwind in {Sector}: ROC +{SectorROC}%  \n   ✅ Positive excess return (Z-score {ZScore})  \n\n   📈 Current Price: {CurrentPrice}\n\n   🟢 Intel: Long momentum continuation in play  \n\n 🔔 Generated by {BotName}  \n 🕒 At {GenerationTime}",
+            "messageMode": "Telegram"
+        }
+    ]
+}

@@ -1,0 +1,112 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Performance Engine: Computes PnL classification, balance updates, and performance metrics for completed trades.",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "performance_engine.py",
+    "bulkOutput": true,
+    "input": {
+      "rows": {
+        "buy_trade_id": {
+          "type": "String"
+        },
+        "sell_trade_id": {
+          "type": "String"
+        },
+        "buy_symbol": {
+          "type": "String"
+        },
+        "sell_symbol": {
+          "type": "String"
+        },
+        "buy_entry_price": {
+          "type": "String"
+        },
+        "sell_entry_price": {
+          "type": "String"
+        },
+        "buy_exit_price": {
+          "type": "String"
+        },
+        "sell_exit_price": {
+          "type": "String"
+        },
+        "quantity": {
+          "type": "String"
+        },
+        "buy_pnl": {
+          "type": "String"
+        },
+        "sell_pnl": {
+          "type": "String"
+        },
+        "total_pnl": {
+          "type": "String"
+        },
+        "exit_time": {
+          "type": "String"
+        }
+      }
+    },
+    "output": {
+      "cycle_id": {
+        "type": "String"
+      },
+      "buy_trade_id": {
+        "type": "String"
+      },
+      "sell_trade_id": {
+        "type": "String"
+      },
+      "buy_symbol": {
+        "type": "String"
+      },
+      "sell_symbol": {
+        "type": "String"
+      },
+      "buy_entry_price": {
+        "type": "String"
+      },
+      "sell_entry_price": {
+        "type": "String"
+      },
+      "buy_exit_price": {
+        "type": "String"
+      },
+      "sell_exit_price": {
+        "type": "String"
+      },
+      "quantity": {
+        "type": "String"
+      },
+      "buy_pnl": {
+        "type": "String"
+      },
+      "sell_pnl": {
+        "type": "String"
+      },
+      "total_pnl": {
+        "type": "String"
+      },
+      "trade_result": {
+        "type": "String"
+      },
+      "pnl_class": {
+        "type": "String"
+      },
+      "balance_before": {
+        "type": "String"
+      },
+      "balance_after": {
+        "type": "String"
+      },
+      "exit_time": {
+        "type": "String"
+      },
+      "processed_time": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "version": "DeskOs-1.5",
+    "description": "TelegramMgr P2 - Render Jinja templates with Message_JSON to produce formatted text_messages",
+    "dependencies": [],
+    "pythonVersion": "3.12.3",
+    "mainScript": {
+        "name": "phase2_combined.py",
+        "bulkOutput": true,
+        "input": {
+            "updatesAndalerts": {
+                "type": "String"
+            },
+            "templates": {
+                "type": "String"
+            }
+        },
+        "output": {
+            "textmessages": {
+                "type": "String"
+            }
+        }
+    }
+}

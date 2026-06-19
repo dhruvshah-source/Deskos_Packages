@@ -1,0 +1,13 @@
+[
+  {
+    "buy_trade_id": "AAPL_BUY_1770294041",
+    "sell_trade_id": "MSFT_SELL_1770294041",
+    "buy_symbol": "AAPL",
+    "sell_symbol": "MSFT",
+    "buy_entry_price": 490.73,
+    "sell_entry_price": 144.66,
+    "quantity": 1,
+    "execution_mode": "SIMULATION",
+    "entry_time": "2026-02-05 17:50:41"
+  }
+]

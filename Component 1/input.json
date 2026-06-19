@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "code": "AAPL",
+      "symbol_id": "AAPL",
+      "recordDateTime": "2026-12-31 16:00:14",
+      "open": 191.1,
+      "high": 191.4,
+      "low": 190.8,
+      "close": 191.25,
+      "volume": 120030
+    },
+    {
+      "code": "AAPL",
+      "symbol_id": "AAPL",
+      "recordDateTime": "2026-12-31 16:00:14",
+      "open": 191.25,
+      "high": 191.55,
+      "low": 191.1,
+      "close": 191.5,
+      "volume": 110210
+    },
+
+    {
+      "code": "MSFT",
+      "symbol_id": "acc441c4-23c5-11ef-844c-509a4c740852",
+      "recordDateTime": "2026-12-31 16:00:14",
+      "open": 412.2,
+      "high": 412.4,
+      "low": 411.7,
+      "close": 411.9,
+      "volume": 80210
+    },
+    {
+      "code": "MSFT",
+      "symbol_id": "d16cb8e4-32ed-11ef-81a7-509a4c740852",
+      "recordDateTime": "2026-12-31 16:00:14",
+      "open": 411.9,
+      "high": 412.1,
+      "low": 411.5,
+      "close": 411.6,
+      "volume": 77400
+    }
+  ]
+}

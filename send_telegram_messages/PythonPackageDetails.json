@@ -1,0 +1,32 @@
+{
+    "version": "DeskOs-1.5",
+    "description": "TelegramMgr P3 - Send formatted messages to Telegram users via bot token",
+    "dependencies": [],
+    "pythonVersion": "3.12.3",
+    "mainScript": {
+        "name": "phase3_send_telegram_messages.py",
+        "bulkOutput": true,
+        "input": {
+            "updatesAndalerts": {
+                "type": "String"
+            },
+            "textmessages": {
+                "type": "String"
+            },
+            "mode": {
+                "type": "String"
+            },
+            "IntelToService": {
+                "type": "String"
+            },
+            "serviceDeliveryChannel": {
+                "type": "String"
+            }
+        },
+        "output": {
+            "results": {
+                "type": "String"
+            }
+        }
+    }
+}

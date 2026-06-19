@@ -1,0 +1,31 @@
+{
+    "version": "DeskOs-1.5",
+    "description": "TelegramMgr P1 - Fetch BotStatic, UpdatesAndAlerts, MessageFormats, IntelToService, Mode, ServiceDeliveryChannel",
+    "dependencies": [],
+    "pythonVersion": "3.12.3",
+    "mainScript": {
+        "name": "phase1_fetch_static_data.py",
+        "bulkOutput": true,
+        "input": {},
+        "output": {
+            "bot_static": {
+                "type": "String"
+            },
+            "updatesAndalerts": {
+                "type": "String"
+            },
+            "templates": {
+                "type": "String"
+            },
+            "IntelToService": {
+                "type": "String"
+            },
+            "mode": {
+                "type": "String"
+            },
+            "serviceDeliveryChannel": {
+                "type": "String"
+            }
+        }
+    }
+}

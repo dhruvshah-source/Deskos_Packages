@@ -1,0 +1,23 @@
+{
+    "version": "DeskOs-1.5",
+    "description": "TelegramMgr P4 - Update status of sent alerts to Sent in UpdatesAndAlerts table",
+    "dependencies": [],
+    "pythonVersion": "3.12.3",
+    "mainScript": {
+        "name": "phase4_updateupdatesandalertsstatus.py",
+        "bulkOutput": true,
+        "input": {
+            "results": {
+                "type": "String"
+            }
+        },
+        "output": {
+            "updated": {
+                "type": "String"
+            },
+            "failed": {
+                "type": "String"
+            }
+        }
+    }
+}

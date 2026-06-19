@@ -1,0 +1,134 @@
+{
+  "name": "Telegram_message_manager",
+  "description": "Fetches unsent alerts, formats them using Jinja templates, sends via Telegram, then updates status to Sent. Updated to DeskOS mySQL-first scheduler pattern.",
+  "flows": [
+    {
+      "type": "mySQLFlow",
+      "id": "flowzero",
+      "name": "Phase 0: ScheduleTrigger",
+      "description": "Lightweight MySQL trigger query to drive DeskOS scheduler before Telegram python flows.",
+      "inputFrom": "",
+      "outputTo": "flowone",
+      "scheduler": {
+        "type": "cronBased",
+        "zoneId": "Europe/London",
+        "startDate": "05/27/2026 12:00 AM[Europe/London]",
+        "endDate": "05/27/2027 12:00 AM[Europe/London]",
+        "cronExpression": "0 */5 * * * *"
+      },
+      "action": {
+        "type": "executeAction",
+        "connectionName": "InstaIntelDeskOSDB",
+        "sqlStatement": "SELECT 1 AS trigger_ok;",
+        "mapper": {}
+      },
+      "metadata": {
+        "position": {
+          "x": "300",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowone",
+      "name": "Phase 1: Fetch All Static Data",
+      "description": "Fetches BotStatic, UpdatesAndAlerts, MessageFormats, IntelToService, Mode, ServiceDeliveryChannel from DB",
+      "inputFrom": "flowone",
+      "outputTo": "flowtwo",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "trigger": "flowzero.trigger_ok"
+        },
+        "algoName": "phase1_fetch_static_data",
+        "mainScript": "phase1_fetch_static_data.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "600",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowtwo",
+      "name": "Phase 2: Generate Formatted Messages",
+      "description": "Renders Jinja templates with Message_JSON data to produce text_messages per alert",
+      "inputFrom": "flowtwo",
+      "outputTo": "flowthree",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "updatesAndalerts": "flowone.updatesAndalerts",
+          "templates": "flowone.templates"
+        },
+        "algoName": "phase2_combined",
+        "mainScript": "phase2_combined.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "900",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowthree",
+      "name": "Phase 3: Send Telegram Messages",
+      "description": "Sends formatted text_messages to Telegram users via bot token",
+      "inputFrom": "flowthree",
+      "outputTo": "flowfour",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "updatesAndalerts": "flowone.updatesAndalerts",
+          "textmessages": "flowtwo.output",
+          "mode": "flowone.mode",
+          "IntelToService": "flowone.IntelToService",
+          "serviceDeliveryChannel": "flowone.serviceDeliveryChannel"
+        },
+        "algoName": "phase3_send_telegram_messages",
+        "mainScript": "phase3_send_telegram_messages.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "1200",
+          "y": "100"
+        }
+      }
+    },
+    {
+      "type": "pythonScriptFlow",
+      "id": "flowfour",
+      "name": "Phase 4: Update UpdatesAndAlerts Status",
+      "description": "Marks successfully sent alerts as Sent in UpdatesAndAlerts table",
+      "inputFrom": "flowfour",
+      "outputTo": "",
+      "scheduler": null,
+      "action": {
+        "type": "pythonExecuteAction",
+        "mapper": {
+          "results": "flowthree.results"
+        },
+        "algoName": "phase4_updateupdatesandalertsstatus",
+        "mainScript": "phase4_updateupdatesandalertsstatus.py",
+        "bulkOutput": false
+      },
+      "metadata": {
+        "position": {
+          "x": "1500",
+          "y": "100"
+        }
+      }
+    }
+  ]
+}

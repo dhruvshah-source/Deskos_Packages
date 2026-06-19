@@ -1,0 +1,13 @@
+[
+  {
+    "buy_trade_id": "HSBA.LSE_BUY_1769148824",
+    "sell_trade_id": "REL.LSE_SELL_1769148824",
+    "buy_symbol": "HSBA.LSE",
+    "sell_symbol": "REL.LSE",
+    "buy_entry_price": 471.67,
+    "sell_entry_price": 165.23,
+    "quantity": 1,
+    "execution_mode": "SIMULATION",
+    "entry_time": "2026-01-23 06:13:44"
+  }
+]

@@ -1,0 +1,1547 @@
+2026-06-01 12:33:53,325 [INFO] Script started, input data read successfully.
+2026-06-01 12:33:53,335 [INFO] Input data saved to input_data.json
+2026-06-01 12:33:53,335 [DEBUG] Updates & Alerts count: 88
+2026-06-01 12:33:53,335 [DEBUG] Text messages count: 3
+2026-06-01 12:33:53,335 [DEBUG] Intel services count: 21
+2026-06-01 12:33:53,336 [DEBUG] Modes count: 3
+2026-06-01 12:33:53,336 [DEBUG] Delivery channels count: 9
+2026-06-01 12:33:53,336 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 12:33:53,336 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 12:33:53,336 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 12:33:53,337 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,337 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 12:33:53,337 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,337 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 12:33:53,337 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,337 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 12:33:53,337 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,337 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 12:33:53,337 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,337 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 12:33:53,337 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 12:33:53,338 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 12:33:53,338 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 12:33:53,338 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 12:33:53,338 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 12:33:53,338 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 12:33:53,338 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,338 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 12:33:53,339 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,339 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 12:33:53,339 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,339 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 12:33:53,339 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,339 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 12:33:53,339 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,339 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 12:33:53,339 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,339 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 12:33:53,339 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 12:33:53,340 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 12:33:53,340 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 12:33:53,340 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 12:33:53,340 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 12:33:53,340 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 12:33:53,340 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,340 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,341 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 12:33:53,341 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,342 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 12:33:53,342 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,343 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 12:33:53,343 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,344 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 12:33:53,344 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,344 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 12:33:53,344 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,344 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 12:33:53,344 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,344 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 12:33:53,344 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,344 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 12:33:53,344 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,345 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 12:33:53,345 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,346 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 12:33:53,346 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,347 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 12:33:53,347 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,347 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 12:33:53,347 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,347 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 12:33:53,347 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,347 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 12:33:53,347 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,347 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 12:33:53,347 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 12:33:53,348 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,348 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 12:33:53,349 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,349 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 12:33:53,350 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,350 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 12:33:53,350 [INFO] Processing alertID=1780294505405, intelID=1000001, user=TradingIntel
+2026-06-01 12:33:53,350 [WARNING] Skipped: No messages found for alertID 1780294505405
+2026-06-01 12:33:53,350 [INFO] Total successful alerts: 0
+2026-06-01 12:33:53,351 [INFO] Output written to output_data.json
+2026-06-01 12:36:41,319 [INFO] Script started, input data read successfully.
+2026-06-01 12:36:41,321 [INFO] Input data saved to input_data.json
+2026-06-01 12:36:41,321 [DEBUG] Updates & Alerts count: 3
+2026-06-01 12:36:41,322 [DEBUG] Text messages count: 3
+2026-06-01 12:36:41,322 [DEBUG] Intel services count: 2
+2026-06-01 12:36:41,322 [DEBUG] Modes count: 2
+2026-06-01 12:36:41,322 [DEBUG] Delivery channels count: 2
+2026-06-01 12:36:41,322 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 12:36:41,322 [ERROR] Unhandled exception occurred.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\Dhruv\Message_manager\send_telegram_messages\phase3_send_telegram_messages.py", line 79, in <module>
+    intel_id = str(entry["intelID"])
+                   ~~~~~^^^^^^^^^^^
+KeyError: 'intelID'
+2026-06-01 12:38:55,276 [INFO] Script started, input data read successfully.
+2026-06-01 12:38:55,291 [INFO] Input data saved to input_data.json
+2026-06-01 12:38:55,291 [DEBUG] Updates & Alerts count: 88
+2026-06-01 12:38:55,291 [DEBUG] Text messages count: 3
+2026-06-01 12:38:55,291 [DEBUG] Intel services count: 21
+2026-06-01 12:38:55,291 [DEBUG] Modes count: 3
+2026-06-01 12:38:55,292 [DEBUG] Delivery channels count: 9
+2026-06-01 12:38:55,292 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 12:38:55,292 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 12:38:55,292 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 12:38:55,292 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,292 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 12:38:55,293 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,293 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 12:38:55,293 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,293 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 12:38:55,293 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,293 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 12:38:55,293 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,294 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 12:38:55,294 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,294 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 12:38:55,294 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,294 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 12:38:55,294 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,294 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 12:38:55,294 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,295 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 12:38:55,295 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,295 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 12:38:55,295 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,295 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 12:38:55,295 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,295 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 12:38:55,296 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,296 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 12:38:55,296 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,296 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 12:38:55,296 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,296 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 12:38:55,296 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,296 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 12:38:55,297 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,297 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 12:38:55,297 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,298 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 12:38:55,298 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,298 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 12:38:55,298 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,298 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 12:38:55,298 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,298 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 12:38:55,298 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,299 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 12:38:55,299 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,299 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 12:38:55,299 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,299 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 12:38:55,299 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,300 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 12:38:55,300 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,300 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 12:38:55,300 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,300 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 12:38:55,300 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,300 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 12:38:55,301 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,301 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 12:38:55,301 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,301 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 12:38:55,301 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,301 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 12:38:55,301 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,302 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 12:38:55,302 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,302 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 12:38:55,302 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,302 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 12:38:55,302 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,302 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 12:38:55,302 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,303 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 12:38:55,303 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,303 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 12:38:55,303 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,303 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 12:38:55,304 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,304 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 12:38:55,304 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,304 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 12:38:55,304 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,304 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 12:38:55,305 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,305 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 12:38:55,305 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,305 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 12:38:55,305 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,305 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 12:38:55,305 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,305 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 12:38:55,306 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,306 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 12:38:55,306 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,306 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 12:38:55,306 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,307 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 12:38:55,307 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,307 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 12:38:55,307 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,307 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 12:38:55,307 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,308 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 12:38:55,308 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,308 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 12:38:55,308 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,308 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 12:38:55,308 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,309 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 12:38:55,309 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,309 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 12:38:55,309 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,309 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 12:38:55,309 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,309 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 12:38:55,310 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,310 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 12:38:55,310 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,310 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 12:38:55,310 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,310 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 12:38:55,310 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,311 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 12:38:55,311 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,311 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 12:38:55,311 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,311 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 12:38:55,311 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,312 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 12:38:55,312 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,312 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 12:38:55,312 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,312 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 12:38:55,312 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,312 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 12:38:55,312 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,312 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 12:38:55,312 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,312 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 12:38:55,312 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 12:38:55,313 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 12:38:55,313 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 12:38:55,313 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 12:38:55,313 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 12:38:55,313 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 12:38:55,313 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,313 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 12:38:55,314 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,314 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 12:38:55,315 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,315 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 12:38:55,315 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,315 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 12:38:55,315 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,315 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 12:38:55,316 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,316 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 12:38:55,316 [INFO] Processing alertID=1780294505405, intelID=1000001, user=TradingIntel
+2026-06-01 12:38:55,316 [DEBUG] text_msg_map keys (first 3): ['1780294505405', '1000000000008002', '1000000000008003']
+2026-06-01 12:38:55,316 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 12:38:55,323 [DEBUG] Starting new HTTPS connection (1): api.telegram.org:443
+2026-06-01 12:39:00,142 [DEBUG] https://api.telegram.org:443 "POST /bot8652356571:AAGWK56j6bSQrjNZBYHp2ZWgK9kWFkWgw2M/sendMessage HTTP/11" 200 658
+2026-06-01 12:39:00,143 [DEBUG] Telegram API response: 200, {"ok":true,"result":{"message_id":3,"from":{"id":8652356571,"is_bot":true,"first_name":"FTSE100_maxatta","username":"FTSE100_maxatta_bot"},"chat":{"id":7419215593,"first_name":"Maxatta","username":"Maxattadesk","type":"private"},"date":1780297739,"text":"Equity Intraday Long Momentum\nHSBA.LSE - HSBC Holdings\nCurrent Price: 1,099.3\nPrev Close: 1,095.0\nYesterday Hi: 1,108.6\nChange: 0.39%\nVol vs 10D Avg: 18.25%\nHeadlines: 1\nAvg Volume: 5,200,000.00\nGenerated: 280526 09:05","entities":[{"offset":0,"length":29,"type":"bold"},{"offset":30,"length":8,"type":"bold"},{"offset":70,"length":7,"type":"bold"},{"offset":195,"length":23,"type":"italic"}]}}
+2026-06-01 12:39:00,144 [INFO] Alert 1780294505405 message status: Sent
+2026-06-01 12:39:00,144 [INFO] Total successful alerts: 1
+2026-06-01 12:39:00,146 [INFO] Output written to output_data.json
+2026-06-01 12:41:52,814 [INFO] Script started, input data read successfully.
+2026-06-01 12:41:52,834 [INFO] Input data saved to input_data.json
+2026-06-01 12:41:52,835 [DEBUG] Updates & Alerts count: 88
+2026-06-01 12:41:52,835 [DEBUG] Text messages count: 3
+2026-06-01 12:41:52,835 [DEBUG] Intel services count: 21
+2026-06-01 12:41:52,835 [DEBUG] Modes count: 3
+2026-06-01 12:41:52,835 [DEBUG] Delivery channels count: 9
+2026-06-01 12:41:52,836 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 12:41:52,836 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 12:41:52,836 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 12:41:52,836 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,837 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 12:41:52,837 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,837 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 12:41:52,837 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,837 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 12:41:52,837 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,838 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 12:41:52,838 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,838 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 12:41:52,838 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,838 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 12:41:52,838 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,839 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 12:41:52,840 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,843 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 12:41:52,843 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,843 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 12:41:52,843 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,844 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 12:41:52,844 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,844 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 12:41:52,844 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,845 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 12:41:52,845 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,845 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 12:41:52,845 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,845 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 12:41:52,845 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,846 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 12:41:52,846 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,846 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 12:41:52,846 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,846 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 12:41:52,846 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,846 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 12:41:52,847 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,847 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 12:41:52,847 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,847 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 12:41:52,847 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,847 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 12:41:52,847 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,847 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 12:41:52,848 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,848 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 12:41:52,848 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,848 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 12:41:52,849 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,849 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 12:41:52,849 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,849 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 12:41:52,850 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,850 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 12:41:52,850 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,850 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 12:41:52,850 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,850 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 12:41:52,851 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,851 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 12:41:52,851 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,851 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 12:41:52,851 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,852 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 12:41:52,852 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,852 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 12:41:52,852 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,852 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 12:41:52,852 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,853 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 12:41:52,853 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,853 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 12:41:52,853 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,853 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 12:41:52,853 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,853 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 12:41:52,854 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,854 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 12:41:52,854 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,854 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 12:41:52,854 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,855 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 12:41:52,855 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,855 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 12:41:52,855 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,855 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 12:41:52,856 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,856 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 12:41:52,856 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,856 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 12:41:52,856 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,856 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 12:41:52,857 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,857 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 12:41:52,857 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,857 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 12:41:52,858 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,858 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 12:41:52,858 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,858 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 12:41:52,858 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,858 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 12:41:52,859 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,859 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 12:41:52,859 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,859 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 12:41:52,859 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,859 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 12:41:52,860 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,860 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 12:41:52,862 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,863 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 12:41:52,863 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,863 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 12:41:52,863 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,863 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 12:41:52,864 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,864 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 12:41:52,864 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,865 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 12:41:52,865 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,865 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 12:41:52,865 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,865 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 12:41:52,865 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,866 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 12:41:52,866 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,866 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 12:41:52,866 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,866 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 12:41:52,866 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,866 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 12:41:52,867 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,867 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 12:41:52,867 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,867 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 12:41:52,868 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,868 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 12:41:52,868 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,868 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 12:41:52,868 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,869 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 12:41:52,869 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,869 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 12:41:52,869 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,870 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 12:41:52,870 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,870 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 12:41:52,870 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,870 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 12:41:52,870 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,870 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 12:41:52,870 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,870 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 12:41:52,871 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,871 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 12:41:52,871 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,871 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 12:41:52,871 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,871 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 12:41:52,871 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,871 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 12:41:52,871 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,871 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 12:41:52,872 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,872 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 12:41:52,872 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,872 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 12:41:52,872 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,872 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 12:41:52,872 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,872 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 12:41:52,872 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,872 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 12:41:52,872 [INFO] Processing alertID=1780294505405, intelID=1000001, user=TradingIntel
+2026-06-01 12:41:52,873 [DEBUG] text_msg_map keys (first 3): ['1780294505405', '1000000000008002', '1000000000008003']
+2026-06-01 12:41:52,873 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 12:41:52,879 [DEBUG] Starting new HTTPS connection (1): api.telegram.org:443
+2026-06-01 12:41:53,695 [DEBUG] https://api.telegram.org:443 "POST /bot8652356571:AAGWK56j6bSQrjNZBYHp2ZWgK9kWFkWgw2M/sendMessage HTTP/11" 200 658
+2026-06-01 12:41:53,696 [DEBUG] Telegram API response: 200, {"ok":true,"result":{"message_id":4,"from":{"id":8652356571,"is_bot":true,"first_name":"FTSE100_maxatta","username":"FTSE100_maxatta_bot"},"chat":{"id":7419215593,"first_name":"Maxatta","username":"Maxattadesk","type":"private"},"date":1780297913,"text":"Equity Intraday Long Momentum\nHSBA.LSE - HSBC Holdings\nCurrent Price: 1,099.3\nPrev Close: 1,095.0\nYesterday Hi: 1,108.6\nChange: 0.39%\nVol vs 10D Avg: 18.25%\nHeadlines: 1\nAvg Volume: 5,200,000.00\nGenerated: 280526 09:05","entities":[{"offset":0,"length":29,"type":"bold"},{"offset":30,"length":8,"type":"bold"},{"offset":70,"length":7,"type":"bold"},{"offset":195,"length":23,"type":"italic"}]}}
+2026-06-01 12:41:53,697 [INFO] Alert 1780294505405 message status: Sent
+2026-06-01 12:41:53,698 [INFO] Total successful alerts: 1
+2026-06-01 12:41:53,700 [INFO] Output written to output_data.json
+2026-06-01 13:19:43,541 [INFO] Script started, input data read successfully.
+2026-06-01 13:19:43,550 [INFO] Input data saved to input_data.json
+2026-06-01 13:19:43,550 [DEBUG] Updates & Alerts count: 88
+2026-06-01 13:19:43,551 [DEBUG] Text messages count: 3
+2026-06-01 13:19:43,551 [DEBUG] Intel services count: 21
+2026-06-01 13:19:43,551 [DEBUG] Modes count: 3
+2026-06-01 13:19:43,551 [DEBUG] Delivery channels count: 9
+2026-06-01 13:19:43,551 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 13:19:43,551 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 13:19:43,552 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 13:19:43,552 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:43,552 [DEBUG] text_msg_map keys (first 3): ['1780268406973', '1000000000008002', '1000000000008003']
+2026-06-01 13:19:43,552 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 13:19:43,560 [DEBUG] Starting new HTTPS connection (1): api.telegram.org:443
+2026-06-01 13:19:44,408 [DEBUG] https://api.telegram.org:443 "POST /bot8652356571:AAGWK56j6bSQrjNZBYHp2ZWgK9kWFkWgw2M/sendMessage HTTP/11" 200 1063
+2026-06-01 13:19:44,409 [DEBUG] Telegram API response: 200, {"ok":true,"result":{"message_id":5,"from":{"id":8652356571,"is_bot":true,"first_name":"FTSE100_maxatta","username":"FTSE100_maxatta_bot"},"chat":{"id":7419215593,"first_name":"Maxatta","username":"Maxattadesk","type":"private"},"date":1780300183,"text":"\ud83d\udea8 HSBA ( HSBC Holdings, LSE) Equity Intraday Long Momentum Intel Alert.  Upward momentum:\n  \n \u2705 3 higher hourly highs:  \n 1,362.0 | 1,365.5 | 1,369.6  \n \u2705 Clean positive news flow (2 articles)  \n \u2705 Low open volatility (<10bps from prev. close at 1,358.0)  \n \u2705 Today\u2019s low: 1,364.4 > Yesterday\u2019s open: 1,321.2  \n  \n \ud83d\udcc8 Current Price: 1,369.6 (+0.85% from yesterday\u2019s close)  \n \ud83d\udcca Volume: -91.51% vs 10-day avg  \n  \n \ud83d\udfe2 Intel: Long momentum continuation in play\n \n \ud83d\udd14 Generated by *RI1021 FTSE100 TechIntel Long 20 BPS DailyEntryPoint Bot*\n \ud83d\udd52 At 010626 12:15","entities":[{"offset":3,"length":69,"type":"bold"},{"offset":467,"length":71,"type":"italic"},{"offset":543,"length":15,"type":"italic"}]}}
+2026-06-01 13:19:44,410 [INFO] Alert 1780268406973 message status: Sent
+2026-06-01 13:19:44,410 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,410 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 13:19:44,410 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,410 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 13:19:44,410 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,410 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 13:19:44,410 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,410 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 13:19:44,410 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,410 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 13:19:44,411 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,411 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 13:19:44,411 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,411 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 13:19:44,411 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,411 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 13:19:44,411 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 13:19:44,412 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 13:19:44,412 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 13:19:44,412 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 13:19:44,412 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 13:19:44,412 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 13:19:44,412 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,412 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,413 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,413 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,413 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,413 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,413 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,413 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 13:19:44,413 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,414 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 13:19:44,414 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 13:19:44,415 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,415 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 13:19:44,416 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,416 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 13:19:44,416 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,416 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 13:19:44,416 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,416 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 13:19:44,416 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,416 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 13:19:44,416 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,417 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 13:19:44,417 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,417 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 13:19:44,417 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,417 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 13:19:44,418 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,418 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 13:19:44,418 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,418 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 13:19:44,418 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,418 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 13:19:44,418 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,418 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 13:19:44,418 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,418 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 13:19:44,418 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,419 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 13:19:44,419 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 13:19:44,420 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,420 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 13:19:44,421 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,421 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 13:19:44,422 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,422 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 13:19:44,423 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,423 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 13:19:44,424 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,424 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 13:19:44,424 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,424 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 13:19:44,424 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 13:19:44,424 [DEBUG] text_msg_map keys (first 3): ['1780268406973', '1000000000008002', '1000000000008003']
+2026-06-01 13:19:44,424 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 13:19:44,424 [DEBUG] Skipped duplicate message for user 7419215593
+2026-06-01 13:19:44,424 [INFO] Total successful alerts: 1
+2026-06-01 13:19:44,426 [INFO] Output written to output_data.json
+2026-06-01 13:49:47,097 [INFO] Script started, input data read successfully.
+2026-06-01 13:49:47,119 [INFO] Input data saved to input_data.json
+2026-06-01 13:49:47,119 [DEBUG] Updates & Alerts count: 88
+2026-06-01 13:49:47,119 [DEBUG] Text messages count: 3
+2026-06-01 13:49:47,119 [DEBUG] Intel services count: 21
+2026-06-01 13:49:47,119 [DEBUG] Modes count: 3
+2026-06-01 13:49:47,119 [DEBUG] Delivery channels count: 9
+2026-06-01 13:49:47,120 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 13:49:47,120 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 13:49:47,120 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 13:49:47,121 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 13:49:47,121 [DEBUG] text_msg_map keys (first 3): ['1780268406973', '1000000000008002', '1000000000008003']
+2026-06-01 13:49:47,122 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 13:49:47,130 [DEBUG] Starting new HTTPS connection (1): api.telegram.org:443
+2026-06-01 13:50:03,137 [DEBUG] https://api.telegram.org:443 "POST /bot8652356571:AAGWK56j6bSQrjNZBYHp2ZWgK9kWFkWgw2M/sendMessage HTTP/11" 200 1063
+2026-06-01 13:50:03,138 [DEBUG] Telegram API response: 200, {"ok":true,"result":{"message_id":6,"from":{"id":8652356571,"is_bot":true,"first_name":"FTSE100_maxatta","username":"FTSE100_maxatta_bot"},"chat":{"id":7419215593,"first_name":"Maxatta","username":"Maxattadesk","type":"private"},"date":1780302002,"text":"\ud83d\udea8 HSBA ( HSBC Holdings, LSE) Equity Intraday Long Momentum Intel Alert.  Upward momentum:\n  \n \u2705 3 higher hourly highs:  \n 1,362.0 | 1,365.5 | 1,369.6  \n \u2705 Clean positive news flow (2 articles)  \n \u2705 Low open volatility (<10bps from prev. close at 1,358.0)  \n \u2705 Today\u2019s low: 1,364.4 > Yesterday\u2019s open: 1,321.2  \n  \n \ud83d\udcc8 Current Price: 1,369.6 (+0.85% from yesterday\u2019s close)  \n \ud83d\udcca Volume: -91.51% vs 10-day avg  \n  \n \ud83d\udfe2 Intel: Long momentum continuation in play\n \n \ud83d\udd14 Generated by *RI1021 FTSE100 TechIntel Long 20 BPS DailyEntryPoint Bot*\n \ud83d\udd52 At 010626 12:15","entities":[{"offset":3,"length":69,"type":"bold"},{"offset":467,"length":71,"type":"italic"},{"offset":543,"length":15,"type":"italic"}]}}
+2026-06-01 13:50:03,139 [INFO] Alert 1780268406973 message status: Sent
+2026-06-01 13:50:03,139 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,139 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 13:50:03,139 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,139 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 13:50:03,139 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,139 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 13:50:03,140 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,140 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 13:50:03,140 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,140 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 13:50:03,140 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,140 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 13:50:03,140 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,140 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 13:50:03,140 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,140 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,141 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,141 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,141 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,141 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,141 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,141 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 13:50:03,141 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,142 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 13:50:03,142 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,142 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 13:50:03,142 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,142 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 13:50:03,144 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,144 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 13:50:03,144 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,144 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 13:50:03,144 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,144 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 13:50:03,144 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,145 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 13:50:03,145 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,145 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 13:50:03,145 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,145 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 13:50:03,146 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,146 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 13:50:03,146 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,146 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 13:50:03,146 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,146 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 13:50:03,147 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,147 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 13:50:03,147 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,147 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 13:50:03,147 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,148 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 13:50:03,148 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,148 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 13:50:03,148 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,148 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 13:50:03,149 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,149 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 13:50:03,149 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,149 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 13:50:03,149 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,149 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 13:50:03,149 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,149 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 13:50:03,149 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,150 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 13:50:03,150 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,150 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 13:50:03,150 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,150 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 13:50:03,150 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,150 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 13:50:03,150 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,150 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 13:50:03,150 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,151 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 13:50:03,151 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,151 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 13:50:03,151 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,151 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 13:50:03,151 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,151 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 13:50:03,151 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,151 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 13:50:03,152 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,152 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 13:50:03,152 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,152 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 13:50:03,152 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,152 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 13:50:03,152 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,152 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 13:50:03,152 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,152 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 13:50:03,153 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,153 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 13:50:03,153 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,153 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 13:50:03,153 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,153 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 13:50:03,153 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,154 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 13:50:03,154 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,154 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 13:50:03,154 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,154 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 13:50:03,155 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,155 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 13:50:03,155 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,155 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 13:50:03,155 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,155 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 13:50:03,155 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,155 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 13:50:03,155 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,155 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 13:50:03,156 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,156 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 13:50:03,156 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,156 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 13:50:03,156 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,156 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 13:50:03,156 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,156 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 13:50:03,156 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,157 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 13:50:03,157 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,157 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 13:50:03,157 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,157 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 13:50:03,157 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,157 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 13:50:03,157 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,158 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 13:50:03,158 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,158 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 13:50:03,158 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,158 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 13:50:03,158 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,158 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 13:50:03,158 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,159 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 13:50:03,160 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,160 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 13:50:03,161 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,161 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 13:50:03,161 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,161 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 13:50:03,161 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,162 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 13:50:03,162 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,162 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 13:50:03,162 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,162 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 13:50:03,163 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,163 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 13:50:03,163 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,163 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 13:50:03,163 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,163 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 13:50:03,164 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,164 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 13:50:03,164 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,164 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 13:50:03,164 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,164 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 13:50:03,164 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 13:50:03,165 [DEBUG] text_msg_map keys (first 3): ['1780268406973', '1000000000008002', '1000000000008003']
+2026-06-01 13:50:03,165 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 13:50:03,165 [DEBUG] Skipped duplicate message for user 7419215593
+2026-06-01 13:50:03,165 [INFO] Total successful alerts: 1
+2026-06-01 13:50:03,168 [INFO] Output written to output_data.json
+2026-06-01 15:02:27,353 [INFO] Script started, input data read successfully.
+2026-06-01 15:02:27,373 [INFO] Input data saved to input_data.json
+2026-06-01 15:02:27,373 [DEBUG] Updates & Alerts count: 88
+2026-06-01 15:02:27,373 [DEBUG] Text messages count: 3
+2026-06-01 15:02:27,373 [DEBUG] Intel services count: 21
+2026-06-01 15:02:27,373 [DEBUG] Modes count: 3
+2026-06-01 15:02:27,373 [DEBUG] Delivery channels count: 9
+2026-06-01 15:02:27,374 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 15:02:27,374 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 15:02:27,374 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 15:02:27,374 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,374 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 15:02:27,374 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,374 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 15:02:27,374 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,374 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,375 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 15:02:27,375 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 15:02:27,376 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,376 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 15:02:27,377 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,377 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 15:02:27,378 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,378 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,379 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 15:02:27,379 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 15:02:27,380 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,380 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 15:02:27,381 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,381 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,382 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,382 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,382 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,382 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,382 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,382 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 15:02:27,382 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,383 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 15:02:27,383 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,384 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 15:02:27,384 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,385 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 15:02:27,385 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,385 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 15:02:27,385 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,385 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 15:02:27,385 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,385 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 15:02:27,385 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,385 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 15:02:27,385 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,385 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 15:02:27,386 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,386 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 15:02:27,386 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,386 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 15:02:27,386 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,386 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 15:02:27,386 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,386 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 15:02:27,386 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,386 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 15:02:27,386 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 15:02:27,386 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 15:02:27,387 [INFO] Total successful alerts: 0
+2026-06-01 15:02:27,390 [INFO] Output written to output_data.json
+2026-06-01 15:04:28,033 [INFO] Script started, input data read successfully.
+2026-06-01 15:04:28,048 [INFO] Input data saved to input_data.json
+2026-06-01 15:04:28,048 [DEBUG] Updates & Alerts count: 88
+2026-06-01 15:04:28,048 [DEBUG] Text messages count: 3
+2026-06-01 15:04:28,048 [DEBUG] Intel services count: 21
+2026-06-01 15:04:28,049 [DEBUG] Modes count: 3
+2026-06-01 15:04:28,049 [DEBUG] Delivery channels count: 9
+2026-06-01 15:04:28,049 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 15:04:28,049 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 15:04:28,050 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 15:04:28,050 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,050 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 15:04:28,050 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,050 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 15:04:28,050 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,050 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 15:04:28,051 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,051 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 15:04:28,051 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,051 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 15:04:28,051 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,051 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 15:04:28,051 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,051 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 15:04:28,051 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,051 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 15:04:28,051 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,051 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,052 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 15:04:28,052 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 15:04:28,053 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 15:04:28,053 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 15:04:28,053 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 15:04:28,053 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 15:04:28,053 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 15:04:28,053 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,053 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,054 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 15:04:28,054 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 15:04:28,055 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,055 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 15:04:28,056 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,056 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 15:04:28,056 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,056 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 15:04:28,056 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,056 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 15:04:28,056 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,057 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 15:04:28,057 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,058 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 15:04:28,058 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,058 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 15:04:28,059 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,059 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 15:04:28,059 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,059 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 15:04:28,059 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,059 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 15:04:28,060 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,060 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 15:04:28,060 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,060 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 15:04:28,060 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,060 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 15:04:28,060 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,060 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,061 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 15:04:28,061 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,062 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 15:04:28,062 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 15:04:28,063 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,063 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 15:04:28,064 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,064 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 15:04:28,065 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,068 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 15:04:28,068 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,068 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 15:04:28,069 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,069 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 15:04:28,069 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,069 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 15:04:28,069 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,069 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 15:04:28,069 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 15:04:28,069 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 15:04:28,069 [INFO] Processing alertID=178030595922842, intelID=1000015, user=Maxatta
+2026-06-01 15:04:28,070 [WARNING] Skipped: Mode is not Telegram (modeName: None)
+2026-06-01 15:04:28,070 [INFO] Total successful alerts: 0
+2026-06-01 15:04:28,072 [INFO] Output written to output_data.json
+2026-06-01 15:06:13,536 [INFO] Script started, input data read successfully.
+2026-06-01 15:06:13,546 [INFO] Input data saved to input_data.json
+2026-06-01 15:06:13,547 [DEBUG] Updates & Alerts count: 88
+2026-06-01 15:06:13,547 [DEBUG] Text messages count: 3
+2026-06-01 15:06:13,547 [DEBUG] Intel services count: 21
+2026-06-01 15:06:13,547 [DEBUG] Modes count: 3
+2026-06-01 15:06:13,547 [DEBUG] Delivery channels count: 9
+2026-06-01 15:06:13,547 [DEBUG] Built text_msg_map with 3 entries.
+2026-06-01 15:06:13,548 [DEBUG] Built intel_service_map with 18 entries.
+2026-06-01 15:06:13,548 [DEBUG] Built service_token_map with 6 Telegram tokens.
+2026-06-01 15:06:13,548 [INFO] Processing alertID=1780268406973, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,548 [WARNING] Skipped: No messages found for alertID 1780268406973
+2026-06-01 15:06:13,548 [INFO] Processing alertID=1780268706049, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,549 [WARNING] Skipped: No messages found for alertID 1780268706049
+2026-06-01 15:06:13,549 [INFO] Processing alertID=1780269005825, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,549 [WARNING] Skipped: No messages found for alertID 1780269005825
+2026-06-01 15:06:13,549 [INFO] Processing alertID=1780269305941, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,549 [WARNING] Skipped: No messages found for alertID 1780269305941
+2026-06-01 15:06:13,549 [INFO] Processing alertID=1780269606017, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,550 [WARNING] Skipped: No messages found for alertID 1780269606017
+2026-06-01 15:06:13,550 [INFO] Processing alertID=1780269905937, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,550 [WARNING] Skipped: No messages found for alertID 1780269905937
+2026-06-01 15:06:13,550 [INFO] Processing alertID=1780270206333, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,550 [WARNING] Skipped: No messages found for alertID 1780270206333
+2026-06-01 15:06:13,550 [INFO] Processing alertID=1780270505209, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,550 [WARNING] Skipped: No messages found for alertID 1780270505209
+2026-06-01 15:06:13,551 [INFO] Processing alertID=1780270806237, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,551 [WARNING] Skipped: No messages found for alertID 1780270806237
+2026-06-01 15:06:13,551 [INFO] Processing alertID=1780271105933, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,551 [WARNING] Skipped: No messages found for alertID 1780271105933
+2026-06-01 15:06:13,551 [INFO] Processing alertID=1780271405989, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,551 [WARNING] Skipped: No messages found for alertID 1780271405989
+2026-06-01 15:06:13,552 [INFO] Processing alertID=1780271705733, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,552 [WARNING] Skipped: No messages found for alertID 1780271705733
+2026-06-01 15:06:13,552 [INFO] Processing alertID=1780272007526, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,552 [WARNING] Skipped: No messages found for alertID 1780272007526
+2026-06-01 15:06:13,552 [INFO] Processing alertID=1780272306089, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,552 [WARNING] Skipped: No messages found for alertID 1780272306089
+2026-06-01 15:06:13,552 [INFO] Processing alertID=1780272606341, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,552 [WARNING] Skipped: No messages found for alertID 1780272606341
+2026-06-01 15:06:13,553 [INFO] Processing alertID=1780272905801, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,553 [WARNING] Skipped: No messages found for alertID 1780272905801
+2026-06-01 15:06:13,553 [INFO] Processing alertID=1780273206173, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,553 [WARNING] Skipped: No messages found for alertID 1780273206173
+2026-06-01 15:06:13,553 [INFO] Processing alertID=1780273506340, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,553 [WARNING] Skipped: No messages found for alertID 1780273506340
+2026-06-01 15:06:13,553 [INFO] Processing alertID=1780273805565, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,553 [WARNING] Skipped: No messages found for alertID 1780273805565
+2026-06-01 15:06:13,554 [INFO] Processing alertID=1780274105613, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,554 [WARNING] Skipped: No messages found for alertID 1780274105613
+2026-06-01 15:06:13,554 [INFO] Processing alertID=1780274405308, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,554 [WARNING] Skipped: No messages found for alertID 1780274405308
+2026-06-01 15:06:13,554 [INFO] Processing alertID=1780274705822, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,554 [WARNING] Skipped: No messages found for alertID 1780274705822
+2026-06-01 15:06:13,555 [INFO] Processing alertID=1780275005893, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,555 [WARNING] Skipped: No messages found for alertID 1780275005893
+2026-06-01 15:06:13,555 [INFO] Processing alertID=1780275306057, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,555 [WARNING] Skipped: No messages found for alertID 1780275306057
+2026-06-01 15:06:13,555 [INFO] Processing alertID=1780275606842, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,555 [WARNING] Skipped: No messages found for alertID 1780275606842
+2026-06-01 15:06:13,555 [INFO] Processing alertID=1780275906069, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,555 [WARNING] Skipped: No messages found for alertID 1780275906069
+2026-06-01 15:06:13,555 [INFO] Processing alertID=1780276205978, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,556 [WARNING] Skipped: No messages found for alertID 1780276205978
+2026-06-01 15:06:13,556 [INFO] Processing alertID=1780276506137, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,556 [WARNING] Skipped: No messages found for alertID 1780276506137
+2026-06-01 15:06:13,556 [INFO] Processing alertID=1780276806469, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,556 [WARNING] Skipped: No messages found for alertID 1780276806469
+2026-06-01 15:06:13,556 [INFO] Processing alertID=1780277105485, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,556 [WARNING] Skipped: No messages found for alertID 1780277105485
+2026-06-01 15:06:13,556 [INFO] Processing alertID=1780277405957, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,556 [WARNING] Skipped: No messages found for alertID 1780277405957
+2026-06-01 15:06:13,556 [INFO] Processing alertID=1780277705784, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,557 [WARNING] Skipped: No messages found for alertID 1780277705784
+2026-06-01 15:06:13,557 [INFO] Processing alertID=1780278005757, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,557 [WARNING] Skipped: No messages found for alertID 1780278005757
+2026-06-01 15:06:13,558 [INFO] Processing alertID=1780278305757, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,558 [WARNING] Skipped: No messages found for alertID 1780278305757
+2026-06-01 15:06:13,558 [INFO] Processing alertID=1780278605961, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,558 [WARNING] Skipped: No messages found for alertID 1780278605961
+2026-06-01 15:06:13,558 [INFO] Processing alertID=1780278905989, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,558 [WARNING] Skipped: No messages found for alertID 1780278905989
+2026-06-01 15:06:13,558 [INFO] Processing alertID=1780279206689, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,559 [WARNING] Skipped: No messages found for alertID 1780279206689
+2026-06-01 15:06:13,559 [INFO] Processing alertID=1780279505509, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,559 [WARNING] Skipped: No messages found for alertID 1780279505509
+2026-06-01 15:06:13,559 [INFO] Processing alertID=1780279805601, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,559 [WARNING] Skipped: No messages found for alertID 1780279805601
+2026-06-01 15:06:13,559 [INFO] Processing alertID=1780280106249, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,559 [WARNING] Skipped: No messages found for alertID 1780280106249
+2026-06-01 15:06:13,559 [INFO] Processing alertID=1780280405085, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,559 [WARNING] Skipped: No messages found for alertID 1780280405085
+2026-06-01 15:06:13,559 [INFO] Processing alertID=1780280705997, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,560 [WARNING] Skipped: No messages found for alertID 1780280705997
+2026-06-01 15:06:13,560 [INFO] Processing alertID=1780281006301, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,560 [WARNING] Skipped: No messages found for alertID 1780281006301
+2026-06-01 15:06:13,560 [INFO] Processing alertID=1780281305785, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,560 [WARNING] Skipped: No messages found for alertID 1780281305785
+2026-06-01 15:06:13,560 [INFO] Processing alertID=1780281605789, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,560 [WARNING] Skipped: No messages found for alertID 1780281605789
+2026-06-01 15:06:13,560 [INFO] Processing alertID=1780281905753, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,560 [WARNING] Skipped: No messages found for alertID 1780281905753
+2026-06-01 15:06:13,561 [INFO] Processing alertID=1780282205893, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,561 [WARNING] Skipped: No messages found for alertID 1780282205893
+2026-06-01 15:06:13,561 [INFO] Processing alertID=1780282505777, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,561 [WARNING] Skipped: No messages found for alertID 1780282505777
+2026-06-01 15:06:13,561 [INFO] Processing alertID=1780282806573, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,561 [WARNING] Skipped: No messages found for alertID 1780282806573
+2026-06-01 15:06:13,561 [INFO] Processing alertID=1780283105577, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,561 [WARNING] Skipped: No messages found for alertID 1780283105577
+2026-06-01 15:06:13,561 [INFO] Processing alertID=1780283405697, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,563 [WARNING] Skipped: No messages found for alertID 1780283405697
+2026-06-01 15:06:13,563 [INFO] Processing alertID=1780283705833, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,563 [WARNING] Skipped: No messages found for alertID 1780283705833
+2026-06-01 15:06:13,563 [INFO] Processing alertID=1780284005936, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,563 [WARNING] Skipped: No messages found for alertID 1780284005936
+2026-06-01 15:06:13,563 [INFO] Processing alertID=1780284305949, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,563 [WARNING] Skipped: No messages found for alertID 1780284305949
+2026-06-01 15:06:13,563 [INFO] Processing alertID=1780284606217, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,563 [WARNING] Skipped: No messages found for alertID 1780284606217
+2026-06-01 15:06:13,564 [INFO] Processing alertID=1780284905213, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,564 [WARNING] Skipped: No messages found for alertID 1780284905213
+2026-06-01 15:06:13,564 [INFO] Processing alertID=1780285205385, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,564 [WARNING] Skipped: No messages found for alertID 1780285205385
+2026-06-01 15:06:13,564 [INFO] Processing alertID=1780285505597, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,564 [WARNING] Skipped: No messages found for alertID 1780285505597
+2026-06-01 15:06:13,564 [INFO] Processing alertID=1780285805917, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,564 [WARNING] Skipped: No messages found for alertID 1780285805917
+2026-06-01 15:06:13,564 [INFO] Processing alertID=1780286106349, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,565 [WARNING] Skipped: No messages found for alertID 1780286106349
+2026-06-01 15:06:13,565 [INFO] Processing alertID=1780286406146, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,565 [WARNING] Skipped: No messages found for alertID 1780286406146
+2026-06-01 15:06:13,565 [INFO] Processing alertID=1780286705561, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,565 [WARNING] Skipped: No messages found for alertID 1780286705561
+2026-06-01 15:06:13,565 [INFO] Processing alertID=1780287005501, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,565 [WARNING] Skipped: No messages found for alertID 1780287005501
+2026-06-01 15:06:13,565 [INFO] Processing alertID=1780287305465, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,565 [WARNING] Skipped: No messages found for alertID 1780287305465
+2026-06-01 15:06:13,565 [INFO] Processing alertID=1780287605929, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,566 [WARNING] Skipped: No messages found for alertID 1780287605929
+2026-06-01 15:06:13,566 [INFO] Processing alertID=1780287905925, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,566 [WARNING] Skipped: No messages found for alertID 1780287905925
+2026-06-01 15:06:13,566 [INFO] Processing alertID=1780288206153, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,566 [WARNING] Skipped: No messages found for alertID 1780288206153
+2026-06-01 15:06:13,566 [INFO] Processing alertID=1780288505421, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,566 [WARNING] Skipped: No messages found for alertID 1780288505421
+2026-06-01 15:06:13,566 [INFO] Processing alertID=1780288805713, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,566 [WARNING] Skipped: No messages found for alertID 1780288805713
+2026-06-01 15:06:13,566 [INFO] Processing alertID=1780289105753, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,567 [WARNING] Skipped: No messages found for alertID 1780289105753
+2026-06-01 15:06:13,567 [INFO] Processing alertID=1780289405761, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,567 [WARNING] Skipped: No messages found for alertID 1780289405761
+2026-06-01 15:06:13,567 [INFO] Processing alertID=1780289705873, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,567 [WARNING] Skipped: No messages found for alertID 1780289705873
+2026-06-01 15:06:13,567 [INFO] Processing alertID=1780290006825, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,567 [WARNING] Skipped: No messages found for alertID 1780290006825
+2026-06-01 15:06:13,567 [INFO] Processing alertID=1780290305913, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,567 [WARNING] Skipped: No messages found for alertID 1780290305913
+2026-06-01 15:06:13,568 [INFO] Processing alertID=1780290606049, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,568 [WARNING] Skipped: No messages found for alertID 1780290606049
+2026-06-01 15:06:13,568 [INFO] Processing alertID=1780290906229, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,568 [WARNING] Skipped: No messages found for alertID 1780290906229
+2026-06-01 15:06:13,568 [INFO] Processing alertID=1780291205245, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,568 [WARNING] Skipped: No messages found for alertID 1780291205245
+2026-06-01 15:06:13,568 [INFO] Processing alertID=1780291506417, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,568 [WARNING] Skipped: No messages found for alertID 1780291506417
+2026-06-01 15:06:13,568 [INFO] Processing alertID=1780291805701, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,568 [WARNING] Skipped: No messages found for alertID 1780291805701
+2026-06-01 15:06:13,569 [INFO] Processing alertID=1780292105749, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,569 [WARNING] Skipped: No messages found for alertID 1780292105749
+2026-06-01 15:06:13,569 [INFO] Processing alertID=1780292405909, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,569 [WARNING] Skipped: No messages found for alertID 1780292405909
+2026-06-01 15:06:13,569 [INFO] Processing alertID=1780292705825, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,569 [WARNING] Skipped: No messages found for alertID 1780292705825
+2026-06-01 15:06:13,569 [INFO] Processing alertID=1780293005625, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,569 [WARNING] Skipped: No messages found for alertID 1780293005625
+2026-06-01 15:06:13,569 [INFO] Processing alertID=1780293305681, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,569 [WARNING] Skipped: No messages found for alertID 1780293305681
+2026-06-01 15:06:13,570 [INFO] Processing alertID=1780293606377, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,570 [WARNING] Skipped: No messages found for alertID 1780293606377
+2026-06-01 15:06:13,570 [INFO] Processing alertID=1780293905497, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,570 [WARNING] Skipped: No messages found for alertID 1780293905497
+2026-06-01 15:06:13,570 [INFO] Processing alertID=1780294205225, intelID=1000001, user=TradingIntel
+2026-06-01 15:06:13,570 [WARNING] Skipped: No messages found for alertID 1780294205225
+2026-06-01 15:06:13,570 [INFO] Processing alertID=178030595922842, intelID=1000015, user=Maxatta
+2026-06-01 15:06:13,570 [DEBUG] text_msg_map keys (first 3): ['178030595922842', '1000000000008002', '1000000000008003']
+2026-06-01 15:06:13,570 [DEBUG] First alert alertID: 1780268406973
+2026-06-01 15:06:13,579 [DEBUG] Starting new HTTPS connection (1): api.telegram.org:443
+2026-06-01 15:06:29,560 [DEBUG] https://api.telegram.org:443 "POST /bot8652356571:AAGWK56j6bSQrjNZBYHp2ZWgK9kWFkWgw2M/sendMessage HTTP/11" 200 997
+2026-06-01 15:06:29,560 [DEBUG] Telegram API response: 200, {"ok":true,"result":{"message_id":7,"from":{"id":8652356571,"is_bot":true,"first_name":"FTSE100_maxatta","username":"FTSE100_maxatta_bot"},"chat":{"id":7419215593,"first_name":"Maxatta","username":"Maxattadesk","type":"private"},"date":1780306588,"text":"\ud83d\udea8  Equity Intraday Long Momentum Intel Alert.\n \n  HSBA (HSBC Holdings, LSE) :\n   \n  \u2705 FTSE100 50%+ Positive by 09:00 (Average: 1,204.7)  \n  \u2705 Asset news flows are positive or neutral (1 Articles)\n  \u2705 LastPx (1,211.0) 30 bps < Yesterday Hi(1,216.8)\n  \ud83d\udcc8 Current Price: 1,211.0 (-1.22% from yesterday\u2019s close)  \n  \ud83d\udcca Volume: 0.00% vs 10-day avg (0.00) \n   \n  \ud83d\udfe2 Intel: Long momentum intraday continuation in play\n  \n  \ud83d\udd14 Generated by RI1033 FTSE100 AMPosVolFinder Long 20 BPS IntraDay Bot\n  \ud83d\udd52 At 010626 14:55","entities":[{"offset":3,"length":73,"type":"bold"},{"offset":420,"length":67,"type":"italic"},{"offset":493,"length":15,"type":"italic"}]}}
+2026-06-01 15:06:29,561 [INFO] Alert 178030595922842 message status: Sent
+2026-06-01 15:06:29,562 [INFO] Total successful alerts: 1
+2026-06-01 15:06:29,564 [INFO] Output written to output_data.json

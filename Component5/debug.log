@@ -1,0 +1,28 @@
+2026-02-05 17:54:30,103 [INFO] performance_engine.py:113 - Performance engine started
+2026-02-05 17:54:30,103 [DEBUG] performance_engine.py:43 - Loading input parameters
+2026-02-05 17:54:30,104 [DEBUG] performance_engine.py:47 - Resolved input path: C:\Users\Lenovo\Desktop\Dhruv\Hourly_Bandit\Component5\input.json
+2026-02-05 17:54:30,104 [DEBUG] performance_engine.py:50 - Input data loaded: [{'buy_trade_id': 'HSBA.LSE_BUY_1769148824', 'sell_trade_id': 'REL.LSE_SELL_1769148824', 'buy_symbol': 'HSBA.LSE', 'sell_symbol': 'REL.LSE', 'buy_entry_price': 471.67, 'sell_entry_price': 165.23, 'buy_exit_price': 427.21, 'sell_exit_price': 250.29, 'quantity': 1.0, 'exit_time': '2026-01-23 07:00:00', 'buy_pnl': -44.46, 'sell_pnl': -85.06, 'total_pnl': -129.52}]
+2026-02-05 17:54:30,104 [DEBUG] performance_engine.py:124 - Processing trade: {'buy_trade_id': 'HSBA.LSE_BUY_1769148824', 'sell_trade_id': 'REL.LSE_SELL_1769148824', 'buy_symbol': 'HSBA.LSE', 'sell_symbol': 'REL.LSE', 'buy_entry_price': 471.67, 'sell_entry_price': 165.23, 'buy_exit_price': 427.21, 'sell_exit_price': 250.29, 'quantity': 1.0, 'exit_time': '2026-01-23 07:00:00', 'buy_pnl': -44.46, 'sell_pnl': -85.06, 'total_pnl': -129.52}
+2026-02-05 17:54:30,104 [DEBUG] performance_engine.py:143 - Total PnL parsed: -129.52
+2026-02-05 17:54:30,104 [DEBUG] performance_engine.py:100 - Classifying PnL: -129.52
+2026-02-05 17:54:30,104 [DEBUG] performance_engine.py:146 - Trade result: LOSS, pnl_class: LOSS
+2026-02-05 17:54:30,105 [DEBUG] performance_engine.py:151 - Balance before: 10000.0
+2026-02-05 17:54:30,105 [DEBUG] performance_engine.py:152 - Balance after: 9870.48
+2026-02-05 17:54:30,105 [DEBUG] performance_engine.py:95 - Generated cycle_id: 2026-01-23_07
+2026-02-05 17:54:30,105 [DEBUG] performance_engine.py:58 - Writing output: [{'cycle_id': '2026-01-23_07', 'buy_trade_id': 'HSBA.LSE_BUY_1769148824', 'sell_trade_id': 'REL.LSE_SELL_1769148824', 'buy_symbol': 'HSBA.LSE', 'sell_symbol': 'REL.LSE', 'buy_entry_price': 471.67, 'sell_entry_price': 165.23, 'buy_exit_price': 427.21, 'sell_exit_price': 250.29, 'quantity': 1.0, 'buy_pnl': -44.46, 'sell_pnl': -85.06, 'total_pnl': -129.52, 'trade_result': 'LOSS', 'pnl_class': 'LOSS', 'balance_before': 10000.0, 'balance_after': 9870.48, 'exit_time': '2026-01-23 07:00:00', 'processed_time': '2026-02-05 17:54:30'}]
+2026-02-05 17:54:30,106 [DEBUG] performance_engine.py:65 - Output written to file: C:\Users\Lenovo\Desktop\Dhruv\Hourly_Bandit\Component5\output.json
+2026-02-05 17:54:30,106 [INFO] performance_engine.py:185 - Performance engine finished successfully
+2026-02-06 12:57:30,024 [INFO] performance_engine.py:113 - Performance engine started
+2026-02-06 12:57:30,025 [DEBUG] performance_engine.py:43 - Loading input parameters
+2026-02-06 12:57:30,025 [DEBUG] performance_engine.py:47 - Resolved input path: C:\Users\Lenovo\Desktop\Dhruv\Hourly_Bandit\Component5\input.json
+2026-02-06 12:57:30,050 [DEBUG] performance_engine.py:50 - Input data loaded: [{'buy_trade_id': 'HSBA.LSE_BUY_1769148824', 'sell_trade_id': 'REL.LSE_SELL_1769148824', 'buy_symbol': 'HSBA.LSE', 'sell_symbol': 'REL.LSE', 'buy_entry_price': 471.67, 'sell_entry_price': 165.23, 'buy_exit_price': 427.21, 'sell_exit_price': 250.29, 'quantity': 1.0, 'exit_time': '2026-01-23 07:00:00', 'buy_pnl': -44.46, 'sell_pnl': -85.06, 'total_pnl': -129.52}]
+2026-02-06 12:57:30,050 [DEBUG] performance_engine.py:124 - Processing trade: {'buy_trade_id': 'HSBA.LSE_BUY_1769148824', 'sell_trade_id': 'REL.LSE_SELL_1769148824', 'buy_symbol': 'HSBA.LSE', 'sell_symbol': 'REL.LSE', 'buy_entry_price': 471.67, 'sell_entry_price': 165.23, 'buy_exit_price': 427.21, 'sell_exit_price': 250.29, 'quantity': 1.0, 'exit_time': '2026-01-23 07:00:00', 'buy_pnl': -44.46, 'sell_pnl': -85.06, 'total_pnl': -129.52}
+2026-02-06 12:57:30,051 [DEBUG] performance_engine.py:143 - Total PnL parsed: -129.52
+2026-02-06 12:57:30,051 [DEBUG] performance_engine.py:100 - Classifying PnL: -129.52
+2026-02-06 12:57:30,051 [DEBUG] performance_engine.py:146 - Trade result: LOSS, pnl_class: LOSS
+2026-02-06 12:57:30,051 [DEBUG] performance_engine.py:151 - Balance before: 10000.0
+2026-02-06 12:57:30,051 [DEBUG] performance_engine.py:152 - Balance after: 9870.48
+2026-02-06 12:57:30,051 [DEBUG] performance_engine.py:95 - Generated cycle_id: 2026-01-23_07
+2026-02-06 12:57:30,052 [DEBUG] performance_engine.py:58 - Writing output: [{'cycle_id': '2026-01-23_07', 'buy_trade_id': 'HSBA.LSE_BUY_1769148824', 'sell_trade_id': 'REL.LSE_SELL_1769148824', 'buy_symbol': 'HSBA.LSE', 'sell_symbol': 'REL.LSE', 'buy_entry_price': 471.67, 'sell_entry_price': 165.23, 'buy_exit_price': 427.21, 'sell_exit_price': 250.29, 'quantity': 1.0, 'buy_pnl': -44.46, 'sell_pnl': -85.06, 'total_pnl': -129.52, 'trade_result': 'LOSS', 'pnl_class': 'LOSS', 'balance_before': 10000.0, 'balance_after': 9870.48, 'exit_time': '2026-01-23 07:00:00', 'processed_time': '2026-02-06 12:57:30'}]
+2026-02-06 12:57:30,053 [DEBUG] performance_engine.py:65 - Output written to file: C:\Users\Lenovo\Desktop\Dhruv\Hourly_Bandit\Component5\output.json
+2026-02-06 12:57:30,054 [INFO] performance_engine.py:185 - Performance engine finished successfully

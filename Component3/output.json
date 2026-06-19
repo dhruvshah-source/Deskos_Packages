@@ -1,0 +1,17 @@
+[
+  {
+    "buy_trade_id": "HSBA.LSE_BUY_1769148824",
+    "sell_trade_id": "REL.LSE_SELL_1769148824",
+    "buy_symbol": "HSBA.LSE",
+    "sell_symbol": "REL.LSE",
+    "buy_entry_price": 471.67,
+    "sell_entry_price": 165.23,
+    "buy_exit_price": 427.21,
+    "sell_exit_price": 250.29,
+    "quantity": 1.0,
+    "exit_time": "2026-01-23 07:00:00",
+    "buy_pnl": -44.46,
+    "sell_pnl": -85.06,
+    "total_pnl": -129.52
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "version": "DeskOs-1.5",
+  "description": "Risk Gate: Applies risk rules on BUY/SELL signals including drift strength, daily limits, cooldown, and loss protection.",
+  "dependencies": [],
+  "pythonVersion": "3.12.3",
+  "mainScript": {
+    "name": "Risk_Control.py",
+    "bulkOutput": true,
+    "input": {
+      "buy": {
+        "type": "String"
+      },
+      "sell": {
+        "type": "String"
+      },
+      "drift": {
+        "type": "String"
+      }
+    },
+    "output": {
+      "allow_trade": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      },
+      "buy": {
+        "type": "String"
+      },
+      "sell": {
+        "type": "String"
+      }
+    }
+  }
+}
